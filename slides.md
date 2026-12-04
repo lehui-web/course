@@ -1193,7 +1193,13 @@ int main(){
 
 ### 两个变量交换演示
 
+<!--
 <iframe src="/animation/jiaohuanbianliang.html" width="100%" height="400px" border="0"></iframe>
+-->
+
+<br>
+
+<swap />
 
 ---
 
@@ -1586,7 +1592,6 @@ int main(){
 ---
 layout: two-cols-header
 ---
-
 
 ### 3064：练12.3 A×B问题
 
@@ -8273,23 +8278,23 @@ layout: two-cols-header
 
 【输出】输出一行，包含一个整数C，表示有C种可能的长方形。
 
-【输入样例】
-
+``` [输入样例1] {lines:false}
 4
-
-【输出样例】
-
+```
+``` [输出样例2] {lines:false}
 2
+```
 
 ::right::
 
-【样例输入 2】
-
+``` [输入样例2] {lines:false}
 6
+```
 
-【样例输出 2】
-
+```[输出样例] {lines:false}
 2
+```
+
 
 **提示**
 
@@ -12132,7 +12137,7 @@ int main(){
 
 ### Vecter2 与 Rectangel
 
-```c 
+```c [raylib 中的定义]
 // Rectangle, 4 components
 typedef struct Rectangle {
     float x;                // Rectangle top-left corner position x
@@ -12148,22 +12153,42 @@ typedef struct Vector2 {
 } Vector2;
 ```
 
+以上是C语言定义结构体的方法
+
+```c [声明]
+Rectangle rect = {30.f, 40.f, 50.f, 100.f};
+Vector2 v = {100.f, 90.f};
+```
+
 
 ---
 layout: two-cols-header
 ---
 
-::left::
+
 
 ### 帧速率
 
-<br> <br>
+::left::
 
-<img src="/image/04/zhensulv.jpg"  class="w-7/8"/>
+<br>
+
+
+<img src="/image/04/fps.jpg"  class="w-6/8"/>
 
 ::right::
 
-帧速率： 游戏运行中，每秒变化的。越多画面越细致。
+
+帧速率（FPS，Frames Per Second）是指视频或游戏画面在每一秒内刷新或显示的静止图像数量。
+
+帧速率越高，画面看起来就越流畅、连贯，动态模糊也会越少。比如，传统电影通常采用 24 FPS 来营造经典的胶片质感；
+
+日常电视节目和网络视频多为 30 FPS 或 60 FPS，能提供清晰顺滑的观看体验；而在电子竞技和大型游戏中，玩家往往追求 120 FPS 甚至更高的帧速率，以获得更快的响应速度和更丝滑的操作手感。
+
+- <Speak> Frame </Speak>
+- <Speak> Per </Speak>
+- <Speak> Second </Speak>
+
 
 ---
 layout: cover
