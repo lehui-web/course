@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>物理移动倒水动画</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/serif.css">
+  
+  <style>
+    .animation-box {
+      background: #e3d8d8;
+      border-radius: 16px;
+      padding: 30px;
+      width: 90%;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    /* 代码面板 */
+    .code-panel {
+      font-family: monospace;
+      font-size: 22px;
+      background: #000;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: left;
+      margin-bottom: 40px;
+    }
+    .code-line { padding: 2px 10px; color: #666; border-left: 3px solid transparent; transition: 0.3s; }
+    .code-line.active { color: #fff; background: #222; border-left-color: #f1c40f; }
+
+    /* 实验桌面 */
+    .stage {
+      position: relative;
+      width: 100%;
+      height: 320px;
+      border-bottom: 4px solid #444;
+      margin-bottom: 20px;
+    }
+
+    /* 水杯外壳：负责控制平移和旋转，必须设置 transform-origin 保证倾斜时从杯口倒出 */
+    .cup-actor {
+      position: absolute;
+      bottom: 15px;
+      width: 80px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+      transform-origin: 50% 20%; /* 旋转中心靠近杯口附近 */
+    }
+
+    /* 初始三杯水在桌面上的绝对定位横坐标 */
+    #actor-a { left: 15%; }
+    #actor-b { left: 45%; }
+    #actor-temp { left: 75%; }
+
+    /* 杯身 */
+    .cup {
+      width: 70px;
+      height: 110px;
+      border: 4px solid #fff;
+      border-top: none;
+      border-radius: 0 0 10px 10px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      background: rgba(255,255,255,0.03);
+    }
+
+    /* 内部液体 */
+    .water { width: 100%; height: 0%; transition: height 0.8s ease; }
+    .water.blue { background: #3498db; }
+    .water.red { background: #e74c3c; }
+
+    .label { margin-top: 8px; font-size: 18px; color: #888; font-weight: bold; }
+
+    /* 动态落水流效果 */
+    .stream {
+      position: absolute;
+      width: 6px;
+      height: 0px;
+      top: 215px; /* 杯口大致高度位置 */
+      z-index: 10;
+      transition: height 0.3s ease, opacity 0.2s;
+      opacity: 0;
+    }
+    .stream.blue { background: #3498db; box-shadow: 0 0 8px #3498db; }
+    .stream.red { background: #e74c3c; box-shadow: 0 0 8px #e74c3c; }
+
+    .control-btn {
+      background: #238636; color: white; border: none; padding: 12px 30px;
+      font-size: 20px; border-radius: 6px; cursor: pointer;
+    }
+    .control-btn:disabled { background: #555; cursor: not-allowed; }
+  </style>
+</head>
+<body>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <section> 
+        <div class="animation-box">
+          <div class="code-panel">
+            <!--改成pre code-->
+            <div class="code-line" id="l1">c = a; // A 移向 C 并倒入</div>
+            <div class="code-line" id="l2">a = b;    // B 移向 A 并倒入</div>
+            <div class="code-line" id="l3">b = c; // C 移向 B 并倒入</div>
+          </div>
+
+          <div class="stage">
+            <!-- 独立下落的垂直水流 -->
+            <div id="water-stream" class="stream"></div>
+
+            <!-- 杯子 A -->
+            <div id="actor-a" class="cup-actor">
+              <div class="cup"><div id="water-a" class="water blue" style="height: 80%;"></div></div>
+              <div class="label" id="lbl-a">a (蓝水)</div>
+            </div>
+
+            <!-- 杯子 B -->
+            <div id="actor-b" class="cup-actor">
+              <div class="cup"><div id="water-b" class="water red" style="height: 80%;"></div></div>
+              <div class="label" id="lbl-b">b (红水)</div>
+            </div>
+
+            <!-- 临时杯 Temp -->
+            <div id="actor-temp" class="cup-actor">
+              <div class="cup"><div id="water-temp" class="water" style="height: 0%;"></div></div>
+              <div class="label">c（空）</div>
+            </div>
+          </div>
+
+          <button class="control-btn" id="run-btn" onclick="playPhysicsAnimation()">⚡ 执行交换动画</button>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({ hash: true });
+
+    // 封装水流下落特效
+    function showStream(xPosition, colorClass, show) {
+      const stream = document.getElementById('water-stream');
+      if (show) {
+        stream.style.left = xPosition + "px";
+        stream.className = `stream ${colorClass}`;
+        stream.style.opacity = "1";
+        //stream.style.height = "100px"; // 让水流向下延长到下方杯口
+      } else {
+        stream.style.opacity = "0";
+        stream.style.height = "0px";
+      }
+    }
+
+    function playPhysicsAnimation() {
+      const btn = document.getElementById('run-btn');
+      const actA = document.getElementById('actor-a');
+      const actB = document.getElementById('actor-b');
+      const actTemp = document.getElementById('actor-temp');
+      
+      const wA = document.getElementById('water-a');
+      const wB = document.getElementById('water-b');
+      const wTemp = document.getElementById('water-temp');
+
+      const l1 = document.getElementById('l1');
+      const l2 = document.getElementById('l2');
+      const l3 = document.getElementById('l3');
+
+      btn.disabled = true;
+
+      // ========================================================
+      // 步骤 1: temp = a; (A 飞向 Temp 倒水)
+      // ========================================================
+      setTimeout(() => {
+        l1.classList.add('active');
+        // A平移到Temp左侧(原本left是15%，移到跟75%靠近的位置，顺便拔高一点)
+        actA.style.transform = "translate(440px, -40px)"; 
+      }, 0);
+
+      setTimeout(() => {
+        // A杯倾斜
+        actA.style.transform = "translate(440px, -40px) rotate(60deg)";
+      }, 800);
+
+      setTimeout(() => {
+        // 喷射蓝水流，同时A水面下降，Temp水面上升
+        showStream(actTemp.offsetLeft - 15, 'blue', true);
+        wA.style.height = "0%";
+        wTemp.className = "water blue";
+        wTemp.style.height = "80%";
+      }, 1300);
+
+      setTimeout(() => {
+        // 停止水流，A杯扶正并飞回原位
+        showStream(0, '', false);
+        actA.style.transform = "translate(440px, -40px) rotate(0deg)";
+      }, 2200);
+
+      setTimeout(() => {
+        actA.style.transform = "translate(0px, 0px)";
+        l1.classList.remove('active');
+      }, 2800);
+
+      // ========================================================
+      // 步骤 2: a = b; (B 飞向 A 倒水)
+      // ========================================================
+      setTimeout(() => {
+        l2.classList.add('active');
+        // B向左平移到A的上方
+        actB.style.transform = "translate(-190px, -40px)";
+      }, 3800);
+
+      setTimeout(() => {
+        // B倾斜
+        actB.style.transform = "translate(-190px, -40px) rotate(-60deg)";
+      }, 4600);
+
+      setTimeout(() => {
+        // 喷射红水流，B变空，A变满(接收红水)
+        showStream(actA.offsetLeft + 85, 'red', true);
+        wB.style.height = "0%";
+        wA.className = "water red";
+        wA.style.height = "80%";
+      }, 5100);
+
+      setTimeout(() => {
+        // B杯扶正
+        showStream(0, '', false);
+        actB.style.transform = "translate(-190px, -40px) rotate(0deg)";
+      }, 6000);
+
+      setTimeout(() => {
+        // B飞回原位
+        actB.style.transform = "translate(0px, 0px)";
+        l2.classList.remove('active');
+      }, 6600);
+
+      // ========================================================
+      // 步骤 3: b = temp; (Temp 飞向 B 倒水)
+      // ========================================================
+      setTimeout(() => {
+        l3.classList.add('active');
+        // Temp向左平移到B上方
+        actTemp.style.transform = "translate(-190px, -40px)";
+      }, 7600);
+
+      setTimeout(() => {
+        actTemp.style.transform = "translate(-190px, -40px) rotate(-60deg)";
+      }, 8400);
+
+      setTimeout(() => {
+        // 喷射蓝水流，Temp变空，B变满(接收蓝水)
+        showStream(actB.offsetLeft + 85, 'blue', true);
+        wTemp.style.height = "0%";
+        wB.className = "water blue";
+        wB.style.height = "80%";
+      }, 8900);
+
+      setTimeout(() => {
+        showStream(0, '', false);
+        actTemp.style.transform = "translate(-190px, -40px) rotate(0deg)";
+      }, 9800);
+
+      setTimeout(() => {
+        actTemp.style.transform = "translate(0px, 0px)";
+        l3.classList.remove('active');
+        
+        // 完结撒花，更新标签
+        document.getElementById('lbl-a').innerText = "a (红水)";
+        document.getElementById('lbl-b').innerText = "b (蓝水)";
+        btn.innerText = "🔄 重新运行";
+        btn.disabled = false;
+      }, 10400);
+    }
+  </script>
+</body>
+</html>

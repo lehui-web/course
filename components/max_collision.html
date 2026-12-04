@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>最大值</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #090d16;
+      color: #f8fafc;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+
+    h2 { color: #38bdf8; text-shadow: 0 0 12px rgba(56, 189, 248, 0.4); margin-bottom: 6px; }
+    p { color: #64748b; font-size: 0.9rem; margin-bottom: 20px; }
+
+    /* 震屏动画类 */
+    .shake {
+      animation: shakeAnim 0.25s cubic-bezier(.36,.07,.19,.97) both;
+    }
+    @keyframes shakeAnim {
+      10%, 90% { transform: translate3d(-2px, -1px, 0); }
+      20%, 80% { transform: translate3d(3px, 2px, 0); }
+      30%, 50%, 70% { transform: translate3d(-5px, -3px, 0); }
+      40%, 60% { transform: translate3d(5px, 3px, 0); }
+    }
+
+    /* 舞台容器 */
+    .stage {
+      position: relative;
+      width: 800px;
+      height: 320px;
+      background: #111827;
+      border: 2px solid #1e293b;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.6), inset 0 0 30px rgba(0,0,0,0.5);
+      overflow: hidden;
+    }
+
+    /* 特效画布粒子层 */
+    #fxCanvas {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      pointer-events: none;
+      z-index: 50;
+    }
+
+    /* MAX 变量家园 Base */
+    .max-home {
+      height: 110px;
+      position: relative;
+      border-bottom: 1px dashed #334155;
+    }
+
+    /* 炫彩 MAX 方块 */
+    #maxBlock {
+      position: absolute;
+      left: 20px;
+      top: 0;
+      width: 90px;
+      height: 90px;
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      border: 3px solid #fef08a;
+      border-radius: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      box-shadow: 0 0 25px rgba(245, 158, 11, 0.6);
+      transition: all 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      z-index: 40;
+    }
+
+    #maxBlock .label { font-size: 0.7rem; color: #fef08a; letter-spacing: 1px; font-weight: 800; }
+    #maxBlock .val { font-size: 2.2rem; font-weight: 900; text-shadow: 0 2px 4px rgba(0,0,0,0.4); }
+
+    /* MAX 升级大招高亮 */
+    #maxBlock.power-up {
+      animation: powerUp 0.6s ease;
+    }
+    @keyframes powerUp {
+      0% { filter: brightness(1); }
+      50% { filter: brightness(2) drop-shadow(0 0 20px #38bdf8); transform: scale(1.3); }
+      100% { filter: brightness(1); }
+    }
+
+    /* 元素阵列 */
+    .array-list {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      height: 150px;
+    }
+
+    .element-card {
+      width: 75px;
+      height: 75px;
+      background: #1e293b;
+      border: 2px solid #334155;
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: #94a3b8;
+      transition: all 0.2s;
+      position: relative;
+    }
+
+    .element-card .index-tag {
+      position: absolute;
+      bottom: -22px;
+      font-size: 0.75rem;
+      color: #475569;
+      font-family: monospace;
+    }
+
+    /* 飘字文字特效 */
+    .float-text {
+      position: absolute;
+      font-weight: 900;
+      font-size: 1.2rem;
+      pointer-events: none;
+      z-index: 100;
+      animation: floatUp 0.8s ease-out forwards;
+    }
+    @keyframes floatUp {
+      0% { opacity: 1; transform: translateY(0) scale(0.8); }
+      50% { opacity: 1; transform: translateY(-30px) scale(1.2); }
+      100% { opacity: 0; transform: translateY(-50px) scale(1); }
+    }
+
+    /* 控制面板 */
+    .log-panel {
+      width: 800px;
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      padding: 0.8rem 1.2rem;
+      border-radius: 10px;
+      color: #38bdf8;
+      font-family: monospace;
+      font-size: 0.95rem;
+      margin-top: 15px;
+      min-height: 48px;
+    }
+
+    .controls {
+      margin-top: 15px;
+      display: flex;
+      gap: 1rem;
+    }
+
+    button {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #fff;
+      border: none;
+      padding: 0.75rem 1.8rem;
+      border-radius: 10px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+      transition: all 0.2s;
+    }
+
+    button:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4); }
+    button:disabled { background: #334155; box-shadow: none; color: #64748b; cursor: not-allowed; transform: none; }
+    .reset-btn { background: #334155; box-shadow: none; }
+    .reset-btn:hover { background: #475569; }
+  </style>
+</head>
+<body>
+
+  <h2>💥 MAX 最大值</h2>
+
+  <div id="stage" class="stage">
+    <canvas id="fxCanvas"></canvas>
+
+    <div class="max-home">
+      <div id="maxBlock">
+        <span class="label">MAX</span>
+        <span id="maxVal" class="val">?</span>
+      </div>
+    </div>
+
+    <div id="arrayList" class="array-list"></div>
+  </div>
+
+  <div id="logPanel" class="log-panel">准备就绪</div>
+
+  <div class="controls">
+    <button id="nextBtn" onclick="startCollision()">💥 开始</button>
+    <button class="reset-btn" onclick="resetDemo()">重置</button>
+  </div>
+
+  <script>
+    const data = [35, 78, 42, 95, 60];
+    let max = null;
+    let currentIndex = 0;
+    let isAnimating = false;
+
+    const stage = document.getElementById('stage');
+    const maxBlock = document.getElementById('maxBlock');
+    const maxValSpan = document.getElementById('maxVal');
+    const arrayList = document.getElementById('arrayList');
+    const logPanel = document.getElementById('logPanel');
+    const nextBtn = document.getElementById('nextBtn');
+    
+    // Canvas 粒子特效引擎
+    const canvas = document.getElementById('fxCanvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = stage.clientWidth;
+      canvas.height = stage.clientHeight;
+    }
+    resizeCanvas();
+
+    class Particle {
+      constructor(x, y, color) {
+        this.x = x;
+        this.y = y;
+        this.color = color;
+        this.radius = Math.random() * 4 + 2;
+        this.vx = (Math.random() - 0.5) * 12;
+        this.vy = (Math.random() - 0.5) * 12;
+        this.alpha = 1;
+        this.decay = Math.random() * 0.03 + 0.02;
+      }
+      draw() {
+        ctx.save();
+        ctx.globalAlpha = this.alpha;
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+        ctx.fillStyle = this.color;
+        ctx.shadowBlur = 10;
+        ctx.shadowColor = this.color;
+        ctx.fill();
+        ctx.restore();
+      }
+      update() {
+        this.x += this.vx;
+        this.y += this.vy;
+        this.alpha -= this.decay;
+      }
+    }
+
+    function createExplosion(x, y, color) {
+      for (let i = 0; i < 35; i++) {
+        particles.push(new Particle(x, y, color));
+      }
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach((p, index) => {
+        if (p.alpha > 0) {
+          p.update();
+          p.draw();
+        } else {
+          particles.splice(index, 1);
+        }
+      });
+      requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+
+    // 飘字特效
+    function spawnFloatText(x, y, text, color) {
+      const el = document.createElement('div');
+      el.className = 'float-text';
+      el.innerText = text;
+      el.style.color = color;
+      el.style.left = `${x}px`;
+      el.style.top = `${y}px`;
+      stage.appendChild(el);
+      setTimeout(() => el.remove(), 800);
+    }
+
+    // 初始化渲染
+    function initArray() {
+      arrayList.innerHTML = '';
+      data.forEach((val, idx) => {
+        const card = document.createElement('div');
+        card.className = 'element-card';
+        card.id = `card-${idx}`;
+        card.innerHTML = `${val}<span class="index-tag">i=${idx}</span>`;
+        arrayList.appendChild(card);
+      });
+    }
+
+    // 碰撞核心逻辑
+    function startCollision() {
+      if (currentIndex >= data.length || isAnimating) return;
+      isAnimating = true;
+
+      const targetCard = document.getElementById(`card-${currentIndex}`);
+      const targetVal = data[currentIndex];
+
+      const cardRect = targetCard.getBoundingClientRect();
+      const stageRect = stage.getBoundingClientRect();
+      
+      const targetLeft = cardRect.left - stageRect.left - 8; 
+      const targetTop = 150; 
+
+      logPanel.innerText = `🚀 MAX 飞跃撞击元素 ${targetVal} (i=${currentIndex})...`;
+
+      // 1. MAX 方块出击
+      maxBlock.style.left = `${targetLeft}px`;
+      maxBlock.style.top = `${targetTop}px`;
+
+      setTimeout(() => {
+        // 2. 发生撞击 moment
+        const impactX = targetLeft + 45;
+        const impactY = targetTop + 45;
+
+        // 震屏
+        stage.classList.add('shake');
+        setTimeout(() => stage.classList.remove('shake'), 250);
+
+        let isNewMax = false;
+        if (currentIndex === 0) {
+          max = targetVal;
+          isNewMax = true;
+          logPanel.innerText = `💥 首次碰撞！MAX 吞噬 ${targetVal}，初始化 MAX = ${max}`;
+        } else if (targetVal > max) {
+          max = targetVal;
+          isNewMax = true;
+          logPanel.innerText = `💥 爆炸击穿！${targetVal} > MAX，更新 MAX = ${targetVal}`;
+        } else {
+          logPanel.innerText = `🛡️ 防御成功！${targetVal} <= MAX，MAX 依然为 ${max}`;
+        }
+
+        // 粒子爆炸与飘字特效
+        if (isNewMax) {
+          createExplosion(impactX, impactY, '#fbbf24');
+          spawnFloatText(impactX - 40, impactY - 30, '+NEW MAX!', '#38bdf8');
+          maxBlock.classList.add('power-up');
+          setTimeout(() => maxBlock.classList.remove('power-up'), 600);
+          maxValSpan.innerText = max;
+        } else {
+          createExplosion(impactX, impactY, '#ef4444');
+          spawnFloatText(impactX - 30, impactY - 30, 'DEFLECT!', '#ef4444');
+        }
+
+        // 3. 弹回原位
+        setTimeout(() => {
+          maxBlock.style.left = '20px';
+          maxBlock.style.top = '0px';
+
+          setTimeout(() => {
+            logPanel.innerText = `🏠 MAX 携带最新值 (${max}) 归位。`;
+            currentIndex++;
+            isAnimating = false;
+
+            if (currentIndex >= data.length) {
+              logPanel.innerText += ` 🎉 全局碰撞结束！最终最大值为 ${max}。`;
+              nextBtn.disabled = true;
+            }
+          }, 450);
+        }, 500);
+      }, 450);
+    }
+
+    function resetDemo() {
+      max = null;
+      currentIndex = 0;
+      isAnimating = false;
+      maxBlock.style.left = '20px';
+      maxBlock.style.top = '0px';
+      maxValSpan.innerText = '?';
+      logPanel.innerText = '已重置，点击“💥 发射碰撞”...';
+      nextBtn.disabled = false;
+    }
+
+    initArray();
+  </script>
+</body>
+</html>
