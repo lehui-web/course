@@ -44,9 +44,9 @@ fonts:
 hideNavControls: true
 ---
 
-# C++基础
+# C++基础篇
 
-绘老师
+乐绘少儿编程
 
 
 ---
@@ -276,17 +276,12 @@ cout << "hello world";
 </v-click>
 
 
-
-
-
-
 ---
 layout: two-cols
 ---
 
 ### 3002：【例2.2】你好世界
 
-时间限制: 1000 ms         内存限制: 65536 KB
 
 【题目描述】
 
@@ -336,12 +331,13 @@ int main(){
 
 
 ---
-layout: two-cols
+layout: two-cols-header
 
 ---
 
 ### 3003：练2.1 春节快乐
-时间限制: 1000 ms  内存限制: 65536 KB
+
+::left::
 
 【题目描述】
 
@@ -401,9 +397,13 @@ layout: two-cols-header
 
 脓包知多少。
 
-【输入】 无
+【输入】 
 
-【输出】输出题目与诗句，其中题目、每句诗句都要换行。
+无
+
+【输出】
+
+输出题目与诗句，其中题目、每句诗句都要换行。
 
 ::right::
 
@@ -845,7 +845,7 @@ class: text-center
 
 ### 什么是变量
 
-变量就是用字母表示数字。【暂时定义】
+变量就是用字母表示数字。
 
 ```c
 #include <bits/stdc++.h>
@@ -1053,13 +1053,14 @@ cm.”，其中n
 
 输出"My height is n cm."
 
-【输入样例】
-
+```[输入样例] {lines:false}
 175
+```
 
-【输出样例】
 
+```[输出样例] {lines:false}
 My height is 175cm.
+```
 
 ::right::
 
@@ -1106,13 +1107,13 @@ layout: two-cols-header
 
 只有一行，一个整数，即输入的第二个整数。
 
-【输入样例】
-
+```[输入样例]{lines:false}
 123 456 789
+```
 
-【输出样例】
-
+```[输出样例]{lines:false}
 456
+```
 
 ::right::
 
@@ -1157,13 +1158,14 @@ layout: two-cols-header
 
 总共种了几棵树。
 
-【输入样例】
-
+```[输入样例]{lines:false}
 50 4
+```
 
-【输出样例】
-
+```[输出样例]{lines:false}
 总的棵数：200
+
+```
 
 ::right::
 
@@ -1250,15 +1252,14 @@ zoom: 0.93
 
 第二行交换后两个瓶子的墨水数量（单位ml）。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 无
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 a=10 b=20
-
 a=20 b=10
+```
 
 ::right::
 
@@ -1305,16 +1306,15 @@ zoom: 0.93
 
 第二行交换后两个瓶子的墨水数量（单位ml）
 
-【输入样例】
 
+```[输入样例]{lines:false}
 10 20
+```
 
-【输出样例】
-
+```[输出样例]{lines:false}
 a=10 b=20
-
 a=20 b=10
-
+```
 ::right::
 
 <br>
@@ -1363,15 +1363,13 @@ zoom: 0.93
 
 交换后水果的编号
 
-
-【输入样例】
-
+```[输入样例] {lines:false}
 1 2 3
+```
 
-【输出样例】
-
+```[输出样例]{lines:false}
 3 1 2
-
+```
 
 ::right::
 
@@ -1428,6 +1426,10 @@ hideInToc: true
 ## 挑战
 
 ---
+layout: two-cols-header
+---
+
+::left::
 
 ### 20210903 交换输出
 
@@ -1441,15 +1443,19 @@ hideInToc: true
 
 一行两个整数b、a，以空格分隔。
 
-【样例输入】
-
+```[输入样例]{lines:false}
 123 12345654321
+```
 
-【样例输出】
-
+```[输出样例] {lines:false}
 12345654321 123
+```
+
+::right::
+
 
 ---
+
 
 ### 20220901指定顺序输出
 
@@ -1464,13 +1470,19 @@ hideInToc: true
 
 一行3个整数c、a、b，整数之间以一个空格分隔。
 
-【样例输入】
+<div class="w-1/2">
 
+```[输入样例]{lines:false}
 1 2 3
+```
 
-【样例输出】
-
+```[输出样例] {lines:false}
 3 1 2
+```
+
+</div>
+
+
 
 ---
 
@@ -1487,14 +1499,17 @@ hideInToc: true
 
 按题目要求输出一个整数。
 
-【样例输入】
+<div class="w-1/2">
 
+```[输入样例]{lines:false}
 9
+```
 
-【样例输出】
-
+```[输出样例]{lines:false}
 10
+```
 
+</div>
 
 
 ---
@@ -1514,7 +1529,7 @@ class: text-center
 
 ## 第3节 变量的类型与输出
 
-绘老师
+
 
 ---
 
@@ -1554,13 +1569,13 @@ layout: two-cols-header
 
 输出一行，即表达式的值。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 2 3 5
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 25
+```
 
 ::right::
 
@@ -1610,13 +1625,13 @@ layout: two-cols-header
 
 一个整数，即 A×B的值。
 
-【输入样例】
-
+```[输入样例]{lines:false}
 3 4
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 12
+```
 
 
 ::right::
@@ -1702,10 +1717,14 @@ int main(){
 </div>
 
 ---
+layout: two-cols-header
+---
 
 ### 字符类型
 
 <br>
+
+::left::
 
 #### 字符的定义与混淆点
 
@@ -1713,9 +1732,11 @@ int main(){
 - 区分变量与字符。'a'、'b'、'c' 这些是字符，读作字符a,字符b，字符c。a、b、c 这些是变量，读作变量a,变量b,变量c。
 - 区分数字与字符。'0'、'1'、'2' 这些是字符，读作字符0，字符1，字符2。0、1、2 这些是数字，读作数字 0，数字 1， 数字2。
 
+::right::
+
 #### 字符的声明与输出
 
-```cpp
+```c
 char a = 'a';
 cout << a;
 ```
@@ -2101,13 +2122,13 @@ layout: two-cols-header
 
 也只有一行，保留3位小数的浮点数。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 12.34521
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 12.345
+```
 
 ::right::
 
@@ -2150,13 +2171,13 @@ layout: two-cols-header
 
 输出三角形的面积。
 
-【输入样例】
-
+```[输入样例]{lines:false}
 9 10
+```
 
-【输出样例】
-
+```[输出样例]{lines:false}
 s=45
+```
 
 ::right::
 
@@ -2199,13 +2220,13 @@ layout: two-cols-header
 
 小明还剩多少钱(保留2位小数)。
 
-【输入样例】
-
+```[输入样例]{lines:false}
 100 100
+```
 
-【输出样例】
-
+```[输出样例]{lines:false}
 20.00
+```
 
 ::right::
 
@@ -2248,13 +2269,13 @@ layout: two-cols-header
 
 输出一个实数，即球的体积，保留到小数点后 2位。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 4
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 267.95
+```
 
 ::right::
 
@@ -2316,13 +2337,16 @@ class: text-center
 
 输出一个整数，表示a、b的乘积。
 
-【样例输入】
+<div class="w-1/2">
 
+```[输入样例] {lines:false}
 123456 123456
+```
 
-【样例输出】
-
+```[输出样例] {lines:false}
 15241383936
+```
+</div>
 
 ---
 
@@ -2338,13 +2362,17 @@ class: text-center
 
 一行两个整数b、a，以空格分隔。
 
-【样例输入】
+<div class="w-1/2">
 
+```[输入样例]{lines:false}
 123 12345654321
+```
 
-【样例输出】
-
+```[输出样例] {lines:false}
 12345654321 123
+```
+
+</div>
 
 ---
 
@@ -2360,13 +2388,17 @@ class: text-center
 
 一行，保留8位小数的浮点数。
 
-【样例输入】
+<div class="w-1/2">
 
+```[输入样例] {lines:false}
 3.1415926535798932
+```
 
-【样例输出】
-
+```[输出样例] {lines:false}
 3.14159265
+```
+
+</div>
 
 ---
 
@@ -2383,13 +2415,17 @@ class: text-center
 
 将计算结果保留6位小数输出。
 
-【样例输入】
+<div class="w-1/2">
+
+```[输入样例] {lines:false}
 1 3 3
+```
 
-【样例输出】
-
+```[输出样例] {lines:false}
 1.000000
+```
 
+</div>
 
 ---
 layout: cover
@@ -2837,8 +2873,12 @@ class: text-center
 ## 挑战
 
 ---
+layout: two-cols-header
+---
 
 ### 计算各个位数的和
+
+
 
 输入一个不超过9999的整数n，计算它每一位上的数字和。
 
@@ -2850,12 +2890,31 @@ class: text-center
 
 输出这个整数每一位的数字和
 
-|样例输入| 样例输出|
-|------|----|
-|12| 3|
-|9999|36|
+::left::
+
+```[输入样例1] {lines:false}
+12
+```
+
+```[输出样例1] {lines:false}
+3
+```
+
+::right::
+
+```[输入样例2] {lines:false}
+9999
+```
+```[输出样例2] {lines:false}
+36
+```
+
+
 
 ---
+layout: two-cols-header
+---
+
 
 ### 数字反转
 
@@ -2873,10 +2932,24 @@ class: text-center
 
 $10000 \le n \le 99999$
 
-|样例输入|样例输出|
-|-------|-------|
-|12300|321|
-|12031|13021|
+::left::
+
+```[输入样例1] {lines:false}
+12300
+```
+
+```[输出样例1] {lines:false}
+321
+```
+
+::right::
+
+```[输入样例2] {lines:false}
+12031
+```
+```[输出样例2] {lines:false}
+13021
+```
 
 
 ---
@@ -2930,6 +3003,7 @@ layout: two-cols-header
 ::left::
 
 【题目描述】
+
 现在给定一个字符，希望你用它构造一个底边长 5个字符，高 3 个字符的等腰字符三角形。
 
 【输入】
@@ -2940,20 +3014,17 @@ layout: two-cols-header
 
 该字符构成的等腰三角形，底边长 5个字符，高为3个字符。
 
-【输入样例】
+```[输入样例] {lines:false}
+*
+```
 
-\*
-
-【输出样例】
-
-<pre>
+```[输出样例] {lines:false}
   *
  ***
 *****
-</pre>
+```
 
 ::right::
-
 
 
 <br>
@@ -3058,6 +3129,22 @@ int main(){
 
 </Transform>
 
+---
+
+### 用数字表示字母
+
+<br>
+
+<img src="/image/02/A.png"  class="w-15"/>
+
+<br>
+
+- ASCII 码实际上就是用数字表示字符，例如用数字 65 表示 字符 A
+- 只需要掌握数字、大写字母、小写字母
+- 不需要记住他们所表示的ASCII码，只需要记住它们的顺序。数字——>小写字母——>大写字母
+- 
+
+
 
 ---
 
@@ -3152,13 +3239,13 @@ layout: two-cols-header
 
 一行，包含相应的字符。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 65
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 A
+```
 
 ::right::
 
@@ -3244,13 +3331,13 @@ layout: two-cols-header
 
 对应的大写字母。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 a
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 A
+```
 
 ::right::
 
@@ -3282,27 +3369,34 @@ layout: two-cols
 ### 3046：练9.3 加四密码
 
 
+
 【题目描述】
 
 要将 China译成密码，译码规律是：用原来字母后面的第 4个字母代替原来的字母．例如，字母 A后面第 4个字母是 E。E代替 A。因此，China应译为 Glmre。
 
 请编一程序，用赋初值的方法使 $c_1、c_2、c_3、c_4、c_5$五个变量的值分别为 C、h、i、n、a，经过运算，使$c_1、c_2、c_3、c_4、c_5$分别变为 G、l、m、r、e，并输出。
 
-【输入】输入长度为 5的字符串（保证字母后面的第 4个字符存在）。
+【输入】
 
-【输出】输出加密后的结果。
+输入长度为 5的字符串（保证字母后面的第 4个字符存在）。
 
-【输入样例】China
+【输出】
 
-【输出样例】Glmre
+输出加密后的结果。
 
 ::right::
 
-<br>
+```[输入样例]{lines:false}
+China
+```
+
+```[输出样例] {lines:false}
+Glmre
+```
+
 
 **字符输入的时候，数据之间可以有空格，也可以没有空格。其他类型输入的时候，数据之间必须空格或者回车。**
 
-<br>
 
 <div v-click>
 
@@ -3344,16 +3438,17 @@ class: text-center
 
 一个整数，表示浮点数的整数部分。
 
-【样例输入】
+<div class='w-1/2'>
 
+```[输入样例] {lines:false}
 3.8889
+```
 
-【样例输出】
-
+```[输出样例] {lines:false}
 3
+```
 
-
-
+</div>
 
 
 ---
@@ -3618,13 +3713,13 @@ layout: two-cols-header
 
 偶数输出yes，否则什么也不输出。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 12
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 yes
+```
 
 ::right::
 
@@ -3669,13 +3764,13 @@ layout: two-cols-header
 
 【输出】输出“天才”或不输出。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 150
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 天才
+```
 
 
 ::right::
@@ -3722,13 +3817,13 @@ layout: two-cols-header
 【输出】
 如果灯是点亮状态输出整数 1，如果灯是熄灭状态输出整数 0。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 5
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 1
+```
 
 ::right::
 
@@ -3778,13 +3873,13 @@ layout: two-cols-header
 【输出】
 一行一句话，表示跳绳的程度。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 220
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 跳绳达人！
+```
 
 
 ::right::
@@ -3838,15 +3933,22 @@ hideInToc: true
 
 如果 H > 55.4，则输出YES。否则，什么也不输出。
 
-【输入样例】
+<div class='w-1/2'>
 
+```[输入样例]{lines:false}
 66.66
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 YES
+```
+
+</div>
 
 ---
+layout: two-cols-header
+---
+
 
 ### 小乐当裁判
 
@@ -3860,12 +3962,26 @@ YES
 
 按照规则输出 win.
 
-【样例】
+::left::
 
-|样例|输出|
-|----|----|
-|77| win|
-|10| |
+```[输入样例1]{lines:false}
+77
+```
+
+```[输出样例1]{lines:false}
+win
+```
+
+::right::
+
+```[输入样例2]{lines:false}
+10
+```
+
+```[输出样例2]{lines:false}
+   
+```
+
 
 
 ---
@@ -3960,13 +4076,13 @@ layout: two-cols-header
 【输出】
 如果灯是点亮状态输出整数 1，如果灯是熄灭状态输出整数 0。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 5
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 1
+```
 
 ::right::
 
@@ -4015,13 +4131,13 @@ layout: two-cols-header
 【输出】
 一行一句话，表示跳绳的程度。
 
-【输入样例】
-
+```[输入样例]{lines:false}
 220
+```
 
-【输出样例】
-
+```[输出样例]{lines:false}
 跳绳达人！
+```
 
 
 ::right::
@@ -4062,18 +4178,20 @@ layout: two-cols-header
 乘坐飞机时，当乘客行李小于等于20公斤时，按每公斤1.68元收费，大于20公斤时，按每公斤1.98元收费，编程计算收费(保留2位小数)。
 
 【输入】
+
 行李重量。
 
 【输出】
+
 费用（保留2位小数）。
 
-【输入样例】
-
+```[输入样例]{lines:false}
 20.00
+```
 
-【输出样例】
-
+```[输出样例]{lines:false}
 33.60
+```
 
 
 ::right::
@@ -4116,13 +4234,13 @@ layout: two-cols-header
 【输出】
 双面打印所需纸的张数。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 7
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 4
+```
 
 
 ::right::
@@ -4167,13 +4285,13 @@ layout: two-cols-header
 
 【输出】如果睡眠时间充足，输出"Yes"；否则输出"No"。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 40 6
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 Yes
+```
 
 
 ::right::
@@ -4222,13 +4340,13 @@ layout: two-cols-header
 【输出】
 输出一行，包含一个整数，表示该玩家至少要使用的牌数。
 
-【输入样例】
-
+```[输入样例] {lines:false}
 3 7
+```
 
-【输出样例】
-
+```[输出样例] {lines:false}
 3
+```
 
 ::right::
 
@@ -4262,10 +4380,12 @@ hideInToc: true
 
 ## 挑战
 ---
+layout: two-cols-header
+---
 
 ### [GESP202406 一级] 立方数
 
-<Transform scale="0.85">
+::left::
 
 小杨有一个正整数 n，他想知道 n 是否是一个立方数。一个正整数 n 是立方数当且仅当存在一个正整数 $x$ 满足 $x \times x \times x = n$
 
@@ -4273,10 +4393,21 @@ hideInToc: true
 
 【输出格式】如果正整数 n 是一个立方数，输出 Yes，否则输出 No。
 
-|输入|输出|
-|---|---|
-|8| Yes|
-|9| No|
+```[输入样例1] {lines:false}
+8
+```
+```[输出样例1] {lines:false}
+yes
+```
+
+```[输入样例2] {lines:false}
+9
+```
+```[输出样例] {lines:false}
+no
+```
+
+::right::
 
 说明/提示
 
@@ -4286,7 +4417,7 @@ hideInToc: true
 
 对于全部数据，保证有 1≤n≤1000。
 
-</Transform>
+
 
 ---
 
@@ -4302,14 +4433,16 @@ hideInToc: true
 
 如果成绩合格，输出字母P，否者输出字母F。 
 
-【样例输入】 
+<div class='w-1/2'>
 
+```[输入样例] {lines:false} 
 59
+```
 
-【样例输出】
-
+```[输出样例] {lines:false}
 F  
-
+```
+</div>
 
 ---
 
@@ -4326,13 +4459,17 @@ F
 
 输出还要等几分钟晶晶才能打电话。
 
-【输入样例】
+<div class='w-1/2'>
 
+```[输入样例] {lines:false} 
 20
+```
 
-【输出样例】
+```[输出样例] {lines:false}
+5 
+```
+</div>
 
-5
 
 ---
 layout: two-cols-header
@@ -4362,17 +4499,21 @@ layout: two-cols-header
 
 ::right::
 
-```[样例输入] {lines:false}
+```[输入样例] {lines:false}
 16 3
 ```
-```[样例输出] {lines:false}
+```[输出样例] {lines:false}
 6
 2
 ```
 
 ---
+layout: two-cols-header
+---
 
 ### 莱西2025402秋游
+
+::left::
 
 四年级五班的老师和学生集体去森林公园秋游，森林公园的摆渡车每车可以坐8个人，请输入老师和学生的总人数，计算需要多少辆摆渡车。
 
@@ -4384,21 +4525,23 @@ layout: two-cols-header
 
 输出一行一个整数，表示摆渡车的数量。
 
-【输入样例 1】
+::right::
 
+```[输入样例] {lines:false} 
 40
+```
 
-【输出样例 1】
-
+```[输出样例] {lines:false}
 5
+```
 
-【输入样例2】
-
+```[输入样例] {lines:false} 
 42
+```
 
-【输出样例2】
-
+```[输出样例] {lines:false}
 6
+```
 
 
 
@@ -4498,7 +4641,7 @@ layout: two-cols-header
 
 ::left::
 
-题目描述】
+【题目描述】
 
 输入两个整数，比较它们的大小。若x>y，输出`>`；若x=y，输出`=`；若x<y，输出`<`。
 
@@ -4510,13 +4653,13 @@ layout: two-cols-header
 
 一个字符。若x>y，输出 > ；若x=y，输出 = ；若x<y，输出 <。
 
-【输入样例】
-
+```[输入样例]{lines:false}
 1000 100
+```
 
-【输出样例】
-
-\>
+```[输出样例]{lines:false}
+>
+```
 
 
 ::right::
@@ -4565,13 +4708,24 @@ layout: two-cols-header
 - 输入的字符是 'b'， 输出 "OMG";
 - 输入的字符是 'a'， 输出 "YES";
 
-|样例输入|样例输出|
-|----|-----|
-|a| It is good|
-|c| Yes!|
 
+```[输入样例1]{lines:false}
+a
+```
+
+```[输出样例1]{lines:false}
+It is good
+```
 
 ::right::
+
+```[输入样例2]{lines:false}
+c
+```
+
+```[输出样例2]{lines:false}
+Yes!
+```
 
 
 <div v-click>
@@ -4579,8 +4733,7 @@ layout: two-cols-header
 ```c [题解.cpp] {maxHeight:'450px'}
 #include <bit/stdc++.h>
 using namespace std;
-int main(){
-    
+int main(){ 
     char c;
     cin >> c;
 
@@ -4743,13 +4896,16 @@ hideInToc: true
 
 按照题目要求输出结果
 
-【样例输入】
+<div class='w-1/2'>
 
+```[输入样例] {lines:false} 
 2 7 2
+```
 
-【样例输出】 
-
-YES 
+```[输出样例] {lines:false}
+YES
+```
+</div>
 
 ---
 
@@ -4767,17 +4923,24 @@ YES
 
 输出一行，包含一个整数，表示邮费。
 
-【输入样例】
+<div class='w-1/2'>
 
+```[输入样例] {lines:false} 
 1200 y
+```
 
-【输出样例】
+```[输出样例] {lines:false}
+17  
+```
+</div>
 
-17
-
+---
+layout: two-cols-header
 ---
 
 ### 20230303. 成绩等级转换
+
+::left::
 
 小明想将自己的百分制成绩转换为等级制，请你帮他完成这样的转换。转换规则为：
 
@@ -4792,12 +4955,23 @@ A.90-100 B.77-89 C.67-76 D.60-66 E.0-59
 输出转换后的等级，一个A-E的大写字母。
 
 
-|样例输入|样例输出|
-|------|-------|
-|85|  B|
-|62| D|
+::right::
 
+```[输入样例1] {lines:false} 
+85
+```
 
+```[输出样例1] {lines:false}
+B 
+```
+
+```[输入样例1=2] {lines:false} 
+62
+```
+
+```[输出样例2] {lines:false}
+D
+```
 
 ---
 layout: cover
@@ -4975,10 +5149,13 @@ if (c >= '0' && c <= '9') cout << "数字";
 - 判断条件要写成c >= 'A' && c <= 'Z'， 不要直接写成 'A' <= c <= 'Z', C++不支持此语法。
 
 ---
-layout: two-cols
+layout: two-cols-header
 ---
 
+::left::
+
 ### 判断字符的类别
+
 
 **标准库\<cctype>库**
 
@@ -4995,7 +5172,7 @@ layout: two-cols
 
 <br>
 
-```cpp[使用库函数，判断字符类型.cpp]
+```c [使用库函数，判断字符类型.cpp]
 char c;
 cin >> c;
 
@@ -5033,13 +5210,21 @@ layout: two-cols-header
 
 【输出】如果输入的字符是数字，输出yes，否则输出no 
  
-【样例1输入】 5
+```[输入样例1]{lines:false}
+5
+```
 
-【样例2输入】A 
+```[输出样例1]{lines:false}
+A
+```
 
-【样例1输出】yes
+```[输入样例2]{lines:false}
+yes
+```
 
-【样例2输出】no
+```[输出样例2]{lines:false}
+no
+```
 
 ::right::
 
@@ -5072,6 +5257,7 @@ int main(){
 layout: two-cols
 ---
 
+
 ###  20211203字符判断 
 
 
@@ -5081,54 +5267,131 @@ layout: two-cols
 
 【输出】 按照题目要求输出YES或者NO 
 
-|样例输入|样例输出|
-|-------|-------|
-|A| YES|
-|a|YES|
-|1|YES|
-|\*|NO|
+
+<table>
+<tbody>
+
+<tr>
+<td>
+
+```[输入样例1]{lines:false}
+A
+```
+
+</td>
+
+<td>
+
+```[输出样例1]{lines:false}
+YES
+```
+
+</td>
+
+</tr>
+
+<tr>
+<td>
+
+```[输入样例2]{lines:false}
+a
+```
+
+</td>
+
+<td>
+
+```[输出样例2]{lines:false}
+YES
+```
+
+</td>
+
+
+</tr>
+
+<tr>
+<td>
+
+```[输入样例3]{lines:false}
+1
+```
+
+</td>
+
+<td>
+
+```[输出样例3]{lines:false}
+YES
+```
+
+</td>
+
+</tr>
+</tbody>
+</table>
+
+
 ::right::
 
-<div v-click>
 
-```cpp [题解1.cpp] {maxHeight:'230px'}
-#include <bit/stdc++.h>
-using namespace std;
-int main(){
-    char a;
-    cin >> a;
+<table>
+<tbody>
 
-    if (c >= 'A' && c <= 'Z' || c >= 'a' && c <= 'z' || c >= '0' && c <= '9'){
-        cout << "YES";
-    } else{
-        cout << "NO";
-    }
+<tr>
+<td>
 
-    return 0;
+```[输入样例4]{lines:false}
+*
+```
+
+</td>
+
+<td>
+
+```[输出样例4]{lines:false}
+NO
+```
+
+</td>
+
+</tr>
+
+
+</tbody>
+
+</table>
+
+
+<v-click>
+
+```c [题解1]
+char a;
+cin >> a;
+
+if (c >= 'A' && c <= 'Z' || c >= 'a' && c <= 'z' || c >= '0' && c <= '9'){
+    cout << "YES";
+} else{
+    cout << "NO";
 }
 ```
 
-</div v-click>
+</v-click>
 
-<div v-click>
+<v-click>
 
-```cpp [题解2.cpp] {maxHeight:'230px'}
-#include <bit/stdc++.h>
-using namespace std;
-int main(){
-    char a;
-    cin >> a;
-    if (isalnum(a)){
-      cout << "YES";
-    }else{
-      cout << "NO";
-    }
-    return 0;
+```c [题解2] {|4|}
+char a;
+cin >> a;
+
+if (isalnum(a)){
+    cout << "YES";
+} else{
+    cout << "NO";
 }
 ```
 
-</div>
-
+</v-click>
 
 
 ---
@@ -5149,13 +5412,12 @@ layout: two-cols-header
 
 如果是英文小写字母，则输出yes，否者输出no。 
 
-样例输入 
-
+```[输入样例] {lines:false}
 k 
-
-样例输出 
-
+```
+```[输出样例] {lines:false} 
 Yes 
+```
 
 ::right::
 
@@ -5197,13 +5459,13 @@ layout: two-cols-header
 
 【输出】 如果是英文大写字母，则输出YES，否者输出NO。 
 
-【样例输入】 
 
-K
-
-【样例输出】
-
-YES
+```[输入样例] {lines:false}
+K 
+```
+```[输出样例] {lines:false} 
+YES 
+```
 
 ::right::
 
@@ -5250,14 +5512,13 @@ layout: two-cols-header
 
 若该生恰好有一门课不及格，输出1；否则输出0。 
 
-【样例输入】 
 
-50 80 
-
-【样例输出】
-
-
-1
+```[输入样例] {lines:false}
+50 80
+```
+```[输出样例] {lines:false} 
+ 1
+```
 
 
 ::right::
@@ -5309,13 +5570,16 @@ hideInToc: true
 
 如果能构成三角形，则输出"yes"，否则输出"no"。
 
-【输入样例】
+<div class='w-1/2'>
 
+```[输入样例] {lines:false}
 3 4 5
+```
+```[输出样例] {lines:false} 
+ yes
+```
 
-【输出样例】
-
-yes
+</div>
 
 ---
 
@@ -5333,14 +5597,20 @@ yes
 
 若是“猪宝宝”请输出 "Pig"；若是“鼠宝宝”请输出 "Mouse"。
 
-【输入样例】
+<div class='w-1/2'>
 
+```[输入样例] {lines:false}
 1 1
+```
+```[输出样例] {lines:false} 
+Pig 
+```
 
-【输出样例】
+</div>
 
-Pig
 
+---
+layout: two-cols-header
 ---
 
 ### 四位数有偶数位吗？
@@ -5355,10 +5625,23 @@ Pig
 
 输出为一行，如果n的千位、百位、十位、个位中的任何一个为偶数，则输出YES, 否则输出NO。
 
-|样例输入|样例输出|
-|-----|----|
-|9999|NO|
-|1234|YES|
+::left::
+
+```[输入样例] {lines:false}
+9999
+```
+```[输出样例] {lines:false} 
+No
+```
+
+::right::
+
+```[输入样例] {lines:false}
+1234
+```
+```[输出样例] {lines:false} 
+YES
+```
 
 
 ---
@@ -5393,13 +5676,13 @@ layout: two-cols-header
 
 【输出】1个整数，即3个整数的最小值。
 
-【样例输入】
 
+```[输入样例] {lines:false}
 2 3 2
-
-【样例输出】
-
+```
+```[输出样例] {lines:false} 
 2
+```
 
 ::right::
 
@@ -5474,13 +5757,13 @@ layout: two-cols-header
 
 一行3个整数，即将a、b、c从小到大排序的3个整数，整数之间以一个空格分隔。
 
-【样例输入】
 
+```[输入样例] {lines:false}
 10 5 20
-
-【样例输出】
-
+```
+```[输出样例] {lines:false} 
 5 10 20
+```
 
 ::right::
 
@@ -5509,48 +5792,53 @@ int main(){
 
 
 ---
-layout: two-cols
----
 
 ### 计费问题
 
-计算邮资、打车费用方法都是类似的。
-- 区分每个分段之间费用计算。
+<br>
+
+1. 超额累进（分段累加 / 切蛋糕式）
+
+- 核心解释：把总量按区间切分成几段，每一段只用自己所在区间的单价计算，最后把各段的费用加起来。哪怕总量涨得再高，前面低档位的部分依然享受原来的单价，不会受到影响。
+- 数学逻辑：总费用 = 第1段用量×单价1 + 第2段用量×单价2 + ...
+- 常见场景：个人所得税、阶梯水电费、出租车里程费、快递超重费。
 
 <br>
-<div v-click>
-<Transform :scale="0.65">
+
+2. 整体跳档（全量算 / 一刀切式）
+
+- 核心解释：也叫“全额累进”。只看总量最终落在了哪个区间，一旦跨过分界线，全部数量（包括前面原本在低区间的部分）统一按新档位的单价重新计算。
+- 数学逻辑：总费用 = 总用量 × 最终所在档位的单价
+- 常见场景：批发阶梯报价、团购折扣、景区团体票、部分航空行李收费。
+
+
+
+---
+layout: two-cols-header
+---
+
+::left::
 
 ### 3104：练18.4 计算邮资
 
-【题目描述】
 根据邮件的重量和用户是否选择加急计算邮费。计算规则：重量在1000克以内(包括1000克), 基本费8元。超过1000克的部分，每500克加收超重费4元，不足500克部分按500克计算；如果用户选择加急，多收5元。
 
-【输入】
+【输入】输入一行，包含整数和一个字符，以一个空格分开，分别表示重量（单位为克）和是否加急。如果字符是y，说明选择加急；如果字符是n，说明不加急。
 
-输入一行，包含整数和一个字符，以一个空格分开，分别表示重量（单位为克）和是否加急。如果字符是y，说明选择加急；如果字符是n，说明不加急。
+【输出】输出一行，包含一个整数，表示邮费。
 
-【输出】
-
-输出一行，包含一个整数，表示邮费。
-
-【输入样例】
-
+```[输入样例]{lines:false}
 1200 y
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 17
-
-</Transform>
-</div>
-
+```
 
 ::right::
 
 <div v-click>
 
-```c [题解.cpp] {maxHeight:'450px'}
+```c [题解.cpp] {maxHeight:'480px'}
 #include <bit/stdc++.h>
 using namespace std;
 int main(){
@@ -5591,7 +5879,6 @@ layout: two-cols
 
 ###  3125：练21.2  邮寄包裹
 
-<Transform :scale="0.78">
 
 邮局对邮寄包裹有如下规定：若包裹的重量超过 30千克，不予邮寄，对可以邮寄的包裹每件收手续费 0.2元，再加上根据下表按重量 x 计算的结果。
 
@@ -5605,40 +5892,33 @@ layout: two-cols
 
 【输入】输入一个整数 x，表示包裹的重量（单位：千克）。(0<x≤100)
 
-【输出】输出对应的费用（答案保留 2位小数）或"Fail"表示无法邮寄。
-
-【输入样例】 7
-
-【输出样例】5.80
-
-</Transform>
-
 ::right::
 
+【输出】输出对应的费用（答案保留 2位小数）或"Fail"表示无法邮寄。
+
+```[输入样例]{lines:false}
+7
+```
+```[输出样例]{lines:false}
+5.80
+```
 
 
 <div v-click>
 
-```c [题解.cpp] {maxHeight:'450px'}
-#include <bit/stdc++.h>
-using namespace std;
-int main(){
-    int x;
+```c [题解.cpp]
+int x;
 
-    cin >> x;
+cin >> x;
 
-    if (x > 30){
-        cout << "Fail";
-    } else if (x > 20){
-        printf("%.2f", (x-20) * 0.70 + 10*0.75 + 10 *0.80 +0.2);
-    } else if (x > 10){
-        printf("%.2f", (x-10) * 0.75 + 10 *0.80 + 0.2);
-    } else {
-        printf("%.2f", x *0.80 + 0.2);
-    }
-
-    
-    return 0;
+if (x > 30){
+    cout << "Fail";
+} else if (x > 20){
+    printf("%.2f", (x-20) * 0.70 + 10*0.75 + 10 *0.80 +0.2);
+} else if (x > 10){
+    printf("%.2f", (x-10) * 0.75 + 10 *0.80 + 0.2);
+} else {
+    printf("%.2f", x *0.80 + 0.2);
 }
 ```
 
@@ -5647,31 +5927,38 @@ int main(){
 
 
 ---
-layout: two-cols
+layout: two-cols-header
 ---
+
+::left::
 
 ###  3128：练21.5  打车费用
 
 周末，格莱尔和爸爸打车到游乐园玩。打车计价方案为：2千米以内起步是6元；超过2千米后按1.8元/千米计价；超过10千米后在1.8元/千米的基础上加价50%。此外，停车等候则按时间计费：每3分钟加收1元（注：不满3分钟不计费）。
 
-【输入】2个整数，分别表示行车路程和停车时间。
+【输入】
 
-【输出】1个数，表示费用。
+2个整数，分别表示行车路程和停车时间。
 
-【输入样例】
+【输出】
 
+1个数，表示费用。
+
+
+```[输入样例]{lines:false}
 1 3
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 7
+```
+
 
 ::right::
 
 
 <div v-click>
 
-```c [题解.cpp] {maxHeight:'450px'}
+```c [题解.cpp]
 #include <bit/stdc++.h>
 using namespace std;
 int main(){
@@ -5703,10 +5990,12 @@ int main(){
 
 
 ---
-layout: two-cols
+layout: two-cols-header
 ---
 
 ###  3088：【例16.3】 收费
+
+::left::
 
 乘坐飞机时，当乘客行李小于等于20公斤时，按每公斤1.68元收费，大于20公斤时，按每公斤1.98
 元收费，编程计算收费(保留2位小数)。
@@ -5719,13 +6008,13 @@ layout: two-cols
 
 费用（保留2位小数）。
 
-【输入样例】
 
+```[输入样例]{lines:false}
 20.00
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 33.60
+```
 
 ::right::
 
@@ -5863,10 +6152,12 @@ int main(){
 </v-click>
 
 ---
-layout: two-cols
+layout: two-cols-header
 ---
 
 ###  3143：【例24.1】 重要的话说 n 遍
+
+::left::
 
 输入一个整数 n，然后输出 n遍"I'm gonna WIN!"。
 
@@ -5878,15 +6169,14 @@ layout: two-cols
 
 输出 n 行"I'm gonna WIN!"。
 
-【输入样例】
 
+```[输入样例]{lines:false}
 2
-
-【输出样例】
-
-I'm gonna WIN!
-
-I'm gonna WIN!
+```
+```[输出样例]{lines:false}
+I`m gonna WIN!
+I`m gonna WIN!
+```
 
 
 ::right::
@@ -5915,10 +6205,12 @@ int main(){
 
 
 ---
-layout: two-cols
+layout: two-cols-header
 ---
 
 ###  3148练24.3 循环输出
+
+::left::
 
 输入一个正整数n(1≤n≤100000)。输出1, 2, 3, ..., n。
 每行一个数字。
@@ -5931,15 +6223,13 @@ layout: two-cols
 
 输出共n行，每行一个数字，第i行包含一个整数i。
 
-【输入样例】
-
+```[输入样例]{lines:false}
 2
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 1
-
 2
+```
 
 ::right::
 
@@ -5967,10 +6257,12 @@ int main(){
 
 
 ---
-layout: two-cols
+layout: two-cols-header
 ---
 
 ###  3149：【例25.1】 不说脏话
+
+::left::
 
 有一天小明说脏话时被老师听到了，结果被罚在黑板上写 n 遍"I don't say swear words!"。
 
@@ -5982,16 +6274,14 @@ layout: two-cols
 
 输出 n 行"I don't say swear words!"。
 
-【输入样例】
 
+```[输入样例]{lines:false}
 2
-
-【输出样例】
-
-I don't say swear words!
-
-I don't say swear words!
-
+```
+```[输出样例]{lines:false}
+I don`t say swear words!
+I don`t say swear words!
+```
 
 ::right::
 
@@ -6072,10 +6362,12 @@ for (char i = 'A'; i <= 'Z'; i++){
 </v-click>
 
 ---
-layout: two-cols
+layout: two-cols-header
 ---
 
 ###  3144【例24.2】 26个兄弟姐妹1
+
+::left::
 
 26个字母26枝花，26个兄弟姐妹是一家。
 
@@ -6091,13 +6383,13 @@ layout: two-cols
 
 一行，按字典顺序输出26个小写英文字母。
 
-【输入样例】
 
+```[输入样例]{lines:false}
 无
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 a b c d e f g h i j k l m n o p q r s t u v w x y z
+```
 
 ::right::
 
@@ -6121,10 +6413,12 @@ int main(){
 
 
 ---
-layout: two-cols
+layout: two-cols-header
 ---
 
 ### 3150【例25.2】 26个兄弟姐妹2
+
+::left::
 
 26个字母26枝花，26个兄弟姐妹是一家，大写字母与小写字母不分家。试编一程序，按顺序输出26个小写英文字母，再按逆序输出26个大写字母。
 
@@ -6136,17 +6430,14 @@ layout: two-cols
 
 2行，第一行按顺序输出26个小写英文字母。第二行按逆序输出26个大写字母。
 
-【输入样例】
 
+```[输入样例]{lines:false}
 无
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 a b c d e f g h i j k l m n o p q r s t u v w x y z
-
 Z Y X W V U T S R Q P O N M L K J I H G F E D C B A
-
-
+```
 
 ::right::
 
@@ -6192,25 +6483,28 @@ hideInToc: true
 
 在屏幕上输出1∼5这几个数字。
 
-【输入】无。
+【输入】
 
-【输出】输出为5行，每行一个数。
+无。
 
-【输入样例】
+【输出】
 
+输出为5行，每行一个数。
+
+<div class='w-1/2'>
+
+```[输入样例]{lines:false}
 无
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 1
-
 2
-
 3
-
 4
-
 5
+```
+
+</div>
 ---
 
 ### 3155：【例26.1】 人类的本质
@@ -6227,15 +6521,18 @@ hideInToc: true
 
 输出这个字母 n次。
 
-【输入样例】
 
+<div class='w-1/2'>
+
+```[输入样例]{lines:false}
 a
-
 2
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 aa
+```
+
+</div>
 
 ---
 
@@ -6251,13 +6548,17 @@ aa
 
 输出 n 到 m 之间所有的字符。（输出一行）
 
-【样例输入1】
 
+<div class='w-1/2'>
+
+```[输入样例]{lines:false}
 1 4
-
-【样例输出】
-
+```
+```[输出样例]{lines:false}
 abcd
+```
+
+</div>
 
 
 ---
@@ -6358,10 +6659,12 @@ int main(){
 ```
 
 ---
-layout: two-cols
+layout: two-cols-header
 ---
 
 ### 3147：练24.2 for循环求和
+
+::left::
 
 利用for循环。计算输出1+2+3+...+n的和。
 
@@ -6373,13 +6676,13 @@ layout: two-cols
 
 如题述，之和。
 
-【输入样例】
 
+```[输入样例]{lines:false}
 10
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 55
+```
 
 ::right::
 
@@ -6408,10 +6711,12 @@ int main(){
 
 
 ---
-layout: two-cols
+layout: two-cols-header
 ---
 
 ### 3159：练26.2 分苹果
+
+::left::
 
 把一堆苹果分给n个小朋友，要使每个人都能拿到苹果，而且每个人拿到的苹果数都不同的话，这堆苹果至少应该有多少个？
 
@@ -6423,13 +6728,13 @@ layout: two-cols
 
 一个整数，表示满足条件的最少苹果个数。
 
-【输入样例】
 
+```[输入样例]{lines:false}
 8
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 36
+```
 
 ::right::
 
@@ -6513,17 +6818,19 @@ layout: two-cols-header
 
 输出一行，该行包含一个浮点数，为要求的平均年龄，保留到小数点后两位。
 
-【输入样例】
 
+<div class='w-1/2'>
+
+```[输入样例]{lines:false}
 2
-
 18
-
 17
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 17.50
+```
+
+</div>
 
 ---
 
@@ -6531,25 +6838,31 @@ layout: two-cols-header
 
 读入n(1≤n≤10000)个整数，求它们的和与均值。
 
-【输入】输入第一行是一个整数n，表示有n个整数。第2∼n+1行每行包含1个整数。每个整数的绝对值均不超过10000。
+【输入】
 
-【输出】输出一行，先输出和，再输出平均值(保留到小数点后5位)，两个数间用单个空格分隔。
+输入第一行是一个整数n，表示有n个整数。第2∼n+1行每行包含1个整数。每个整数的绝对值均不超过10000。
 
-【输入样例】
+【输出】
 
+输出一行，先输出和，再输出平均值(保留到小数点后5位)，两个数间用单个空格分隔。
+
+
+<div class='w-1/2'>
+
+```[输入样例]{lines:false}
 4
-
 344
-
 222
-
 343
-
 222
+```
+```[输出样例]{lines:false}
+1131 282.75000
 
-【输出样例】
+```
 
-1131 &nbsp; 282.75000
+</div>
+
 
 ---
 layout: cover
@@ -6633,21 +6946,16 @@ layout: two-cols-header
 
 【输出】输出若干行，每行一个3的倍数。
 
-【输入样例】
-
+```[输入样例]{lines:false}
 10
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 3
-
 6
-
 9
-
+```
 
 ::right::
-
 
 <div v-click>
 
@@ -6674,10 +6982,12 @@ int main(){
 
 
 ---
-layout: two-cols
+layout: two-cols-header
 ---
 
 ### 3158：练26.1 输出偶数
+
+::left::
 
 按照由小到大的顺序，输出1∼n之间的所有偶数。
 
@@ -6689,13 +6999,13 @@ layout: two-cols
 
 输出为一行，各个偶数之间用一个空格隔开。
 
-【输入样例】
 
+```[输入样例]{lines:false}
 10
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 2 4 6 8 10
+```
 
 ::right::
 
@@ -6784,8 +7094,6 @@ for (int i = 1; i <= 20; i++){
 </div>
 
 
-
-
 ---
 
 ### 计数
@@ -6830,16 +7138,13 @@ layout: two-cols-header
 
 输出一个整数，表示成绩为优秀的人数。 
 
-【样例输入】 
-
-10 
-
-85 70 99 90 78 55 100 62 88 84 
-
-【样例输出】 
-
+```[输入样例]{lines:false}
+10
+85 70 99 90 78 55 100 62 88 84
+```
+```[输出样例]{lines:false}
 5
-
+```
 ::right::
 
 
@@ -6888,11 +7193,11 @@ layout: two-cols-header
 
 ::right::
 
-```[样例输入] {lines:false}
+```[输入样例] {lines:false}
 5 1 10 
 11 8 1 10 16 
 ```
-```[样例输出] {lines:false}
+```[输出样例] {lines:false}
 3
 ```
 
@@ -6960,13 +7265,13 @@ layout: two-cols
 
 输出一行，包含一个整数，表示 m 到 n（包括 m 和 n）之间的所有奇数的和。
 
-【输入样例】
 
+```[输入样例]{lines:false}
 7 15
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 55
+```
 
 ::right::
 
@@ -7014,13 +7319,13 @@ layout: two-cols-header
 
 输出为一行，两个数(用一个空格隔开)，偶数之和与奇数之和。
 
-【输入样例】
 
+```[输入样例]{lines:false}
 10
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 30 25
+```
 
 ::right::
 
@@ -7054,9 +7359,10 @@ int main(){
 layout: two-cols-header
 ---
 
+::left::
+
 ### 字符串中字符'A'的数量
 
-::left::
 
 输入一个字符串，统计其中字符 'A' 的数量并且输出。
 
@@ -7070,12 +7376,21 @@ layout: two-cols-header
 
 输出一行，包含一个整数，为输入字符串中'A'的数量
 
-|样例输入|样例输出|
-|------|------|
-|12 AabdkeaokktA|2|
-|12 sdaopjsapojr|0|
+```[输入样例1]{lines:false}
+12 AabdkeaokktA
+```
+```[输出样例1]{lines:false}
+2
+```
 
 ::right::
+
+```[输入样例2]{lines:false}
+sdaopjsapojr
+```
+```[输出样例2]{lines:false}
+0
+```
 
 
 <div v-click>
@@ -7127,13 +7442,13 @@ hideInToc: true
 
 输出一行，包行一个整数，表示累加的结果。
 
-【输入样例】
-
+```[输入样例]{lines:false}
 50 85
+```
 
-【输出样例】
-
+```[输出样例]{lines:false}
 204
+```
 
 ---
 
@@ -7151,15 +7466,14 @@ hideInToc: true
 
 输出满足题目要求的累加和。 
 
-【样例输入】 
-
+```[输入样例] {lines:false}
 10 7 
-
 2 5 7 17 11 18 4 27 1 7 
+```
 
-【样例输出】
-
+```[输出样例] {lines:false}
 58
+```
 
 ---
 
@@ -7175,13 +7489,16 @@ hideInToc: true
 
 输出一行，给出一个正整数，是5个数中小于a的数的和。 
 
-【样例输入】
+<div class='w-1/2'>
 
-10 1 2 3 4 11 
-
-【样例输出】
-
+```[输入样例]{lines:false}
+10 1 2 3 4 11
+```
+```[输出样例]{lines:false}
 10
+```
+
+</div>
 
 ---
 
@@ -7199,13 +7516,17 @@ hideInToc: true
 
 一个整数，表示1~N中所有幻数的和。 
 
-【样例输入】
 
+<div class='w-1/2'>
+
+```[输入样例]{lines:false}
 14
-
-【样例输出】
-
+```
+```[输出样例]{lines:false}
 21
+```
+
+</div>
 
 ---
 
@@ -7217,22 +7538,27 @@ hideInToc: true
 
 输入有两行：第一行包含一个正整数k，第二行包含k个正整数，每两个正整数用一个空格分开。 
 
-【输出】输出有三行，第一行为1出现的次数，，第二行为5出现的次数，第三行为10出现的次数。 
+【输出】
 
-【样例输入】
+输出有三行，第一行为1出现的次数，，第二行为5出现的次数，第三行为10出现的次数。 
 
+
+<div class='w-1/2'>
+
+```[输入样例]{lines:false}
 5
-
 1 5 8 10 5
-
-【样例输出】 
-
-1 
-
-2
-
+```
+```[输出样例]{lines:false}
 1
+2
+1
+```
 
+</div>
+
+---
+layout: two-cols-header
 ---
 
 ### 字符串中含有字母的数量
@@ -7250,10 +7576,28 @@ hideInToc: true
 
 输出一行，包含一个整数，为输入字符串含有字母的数量
 
-|样例输入|样例输出|
-|------|------|
-|12 &nbsp; AbcdeF12348N|7|
-|12 &nbsp; #*(-ABC87548) |3|
+::left::
+
+
+```[输入样例]{lines:false}
+12 AbcdeF12348N
+```
+```[输出样例]{lines:false}
+7
+```
+
+::right::
+
+
+
+```[输入样例]{lines:false}
+12 &nbsp; #*(-ABC87548)
+```
+```[输出样例]{lines:false}
+3
+```
+
+
 
 ---
 layout: cover
@@ -7546,7 +7890,7 @@ layout: two-cols-header
 
 ::left::
 
-### 202502 7~9年级组 考试
+### 202502 7~9年级组 (莱西)
 
 
 军训后进行了一次考试，考试内容包含了专业课，常规课以及选修课，现在给你 N 位考生的姓名和三门课的成绩，请你设计程序输出总分最高的学生姓名（总分不会相同）。
@@ -7594,18 +7938,13 @@ cout << name;
 
 </div>
 
-
-
-
-
-
 ---
 layout: two-cols-header
 ---
 
-### B2057 最高的分数
-
 ::left::
+
+### B2057 最高的分数
 
 孙老师讲授的《计算概论》这门课期中考试刚刚结束，他想知道考试中取得的最高分数。因为人数比较多，他觉得这件事情交给计算机来做比较方便。你能帮孙老师解决这个问题吗？
 
@@ -7617,20 +7956,17 @@ layout: two-cols-header
 
 输出一个整数，即最高的成绩。
 
-
-【输入】
-
-> 5
-
-> 85 78 90 99 60
-
-
-【输出】
-
-> 99
-
-
 ::right::
+
+```[输入样例]{lines:false}
+5
+85 78 90 99 60
+```
+
+```[输出样例] {lines:false}
+99
+```
+
 
 <div v-click>
 
@@ -7655,9 +7991,6 @@ int main(){
 </div>
 
 
-
-
-
 ---
 layout: two-cols-header
 ---
@@ -7676,15 +8009,15 @@ layout: two-cols-header
 
 输出一行，表示序列的最大跨度值。
 
-【样例输入】
+```[输入样例] {lines:false}
+6
+3 0 8 7 5 9
+```
 
-> 6
+```[输出样例] {lines:false}
+9
+```
 
-> 3 0 8 7 5 9
-
-【样例输出】
-
-> 9
 
 ::right::
 
@@ -7713,10 +8046,6 @@ int main(){
 ```
 
 </div>
-
-
-
-
 
 
 ---
@@ -7750,11 +8079,11 @@ hideInToc: true
 
 输出一个整数，即所有山峰中的最高峰高度。
 
-```[样例输入] {lines:false}
+```[输入样例] {lines:false}
 6
 1500 3200 4500 2800 4100 3900
 ```
-```[样例输出] {lines:false}
+```[输出样例] {lines:false}
 泰山绝顶高度为: 4500
 ```
 
@@ -7768,19 +8097,17 @@ hideInToc: true
 
 请你编写程序，计算并输出：整个蜀道中的最高峰高度（六龙回日之高标）；整个蜀道中的最深谷底高度（冲波逆折之回川）；最终的天地总落差（即 最高峰 - 最深谷底）。
 
-【输入】
+```[输入样例] {lines:false}
+5
+1500 3800 900 4200 2100
+```
 
-> 5
+```[输出样例] {lines:false}
+最高峰: 4200
+最深谷底: 900
+天地总落差: 3300
 
-> 1500 3800 900 4200 2100
-
-【输出】
-
-> 最高峰: 4200
-
-> 最深谷底: 900
-
-> 天地总落差: 3300
+```
 
 ---
 
@@ -8026,6 +8353,8 @@ layout: two-cols-header
 
 一行，若干个整数，表示所有的“水仙花数”，两数之间以一个空格隔开。
 
+::right::
+
 ```[输入样例] {lines:false}
 无
 ```
@@ -8033,7 +8362,6 @@ layout: two-cols-header
 ```[输出样例] {lines:false}
 153 370 371 407
 ```
-::right::
 
 <div v-click>
 
@@ -8055,13 +8383,9 @@ int main(){
 
     return 0;
 }
-
 ```
 
 </div>
-
-
-
 
 
 ---
@@ -8120,13 +8444,13 @@ int main(){
 
 
 
-
-
 ---
-layout : two-cols
+layout : two-cols-header
 ---
 
 ### 质数
+
+::left::
 
 输入一个数，判断这个数是否是质数。
 
@@ -8141,7 +8465,10 @@ layout : two-cols
 
 ::right::
 
-<div v-click>
+
+<v-click>
+
+````md magic-move
 
 ```c [题解]
 #include <bits/stdc++.h>
@@ -8160,14 +8487,29 @@ int main(){
 
     return 0;
 }
-
 ```
 
-</div>
+```c [只求质数] {|12|}
+#include <bits/stdc++.h>
+using namespace std;
 
+int main(){
 
+    int n;
+    bool flag = true;
+    cin >> n;
+    for (int i = 2; i < n; i++){
+        if (n % i == 0) flag = false;
+    }
+    if (flag == true) cout << "质数";
+    
+    return 0;
+}
+```
 
+````
 
+</v-click>
 
 
 
@@ -8202,10 +8544,6 @@ layout : two-cols
 对应代码中的 break 与结果输出。一旦在“灯火阑珊”（条件最深处/角落）找到了正确的目标，算法便立刻停止无谓的搜索，圆满结束。
 
 
-
-
-
-
 ---
 layout: cover
 background: /image/fanchuan.jpg
@@ -8235,13 +8573,17 @@ hideInToc: true
 
 输出一行，包含两个整数，中间用一个空格隔开：第一位数：方框 $\square$ 中应该填入的数字；第二位数：算式成立时的最终乘积。
 
-【样例输入】
 
-无输入
+<div class='w-1/2'>
 
-【样例输出】
-
+```[输入样例]{lines:false}
+无
+```
+```[输出样例]{lines:false}
 9 790
+```
+
+</div>
 
 ---
 
@@ -8255,9 +8597,16 @@ hideInToc: true
 
 【输出格式】按从小到大的顺序输出所有满足条件的三位数，中间用空格隔开。如果没有满足条件的三位数，则不输出任何内容。
 
-【样例输入】 6
+<div class='w-1/2'>
 
-【样例输出】 123 201 303
+```[输入样例]{lines:false}
+6
+```
+```[输出样例]{lines:false}
+123 201 303
+```
+
+</div>
 
 (注意：303 由于百位和个位重复，不符合互不相同，实际输出中只包含百/十/个互不相等的奇数，如 105、123、201，具体由程序穷举计算)数据规模与约定对于 $100\%$ 的数据，$1 \le S \le 27$。
 
@@ -8416,16 +8765,18 @@ layout: two-cols-header
 
 ::right::
 
-```[样例输入] {lines:false}
+```[输入样例] {lines:false}
 2 3 2
 ```
 
-```[样例输出] {lines:false}
+```[输出样例] {lines:false}
 23
 ```
 
 
-<div v-click>
+<v-click>
+
+````md magic-move
 
 ```c [题解.cpp]
 #include <bits/stdc++.h>
@@ -8437,6 +8788,7 @@ int main(){
 
     // 【枚举核心】从 1 开始依次尝试每一种可能的总人数
     //  在 1 到 100000 之间必定能找到解
+
     for (int i = 1; i <= 100000; i++) {
         if (i % 3 == a && i % 5 == b && i % 7 == c) {
             cout << i << "\n";
@@ -8447,7 +8799,30 @@ int main(){
     return 0;
 }
 ```
-</div>
+
+```c {|10-11|}
+#include <bits/stdc++.h>
+using namespace std;
+int main(){
+
+    int a, b, c;
+    cin >> a >> b >> c;
+
+    // 【枚举核心】从 1 开始依次尝试每一种可能的总人数
+    //  在 1 到 100000 之间必定能找到解
+    // 求最大，从最大的开始，第一个找打的就是最大的。
+    for (int i = 100000; i > 0; i--) { 
+        if (i % 3 == a && i % 5 == b && i % 7 == c) {
+            cout << i << "\n";
+            break; // 找到最小的解（第一个满足的数）立刻退出
+        }
+    }
+
+    return 0;
+}
+```
+````
+</v-click>
 
 
 ---
@@ -8727,11 +9102,11 @@ layout: two-cols
 layout: two-cols-header
 ---
 
+::left::
+
 ### 剪枝与约束【了解】
 
 <br>
-
-::left::
 
 <img src="/image/yueshujianzhi.png" class="w-7/8" />
 
@@ -8861,7 +9236,6 @@ layout: two-cols-header
 
 ### 重要结论
 
-
 对于面积为36的长方形，组成它的面积只需要枚举到6就可以了。而6正好是 $\sqrt{36} = 6$。这是巧合吗？
 
 <v-click>
@@ -8923,9 +9297,6 @@ $$a\leq\sqrt n\leq b$$
 
 
 
-
-
-
 ---
 layout: two-cols-header
 ---
@@ -8982,12 +9353,6 @@ int main(){
 ```
 
 
-
-
-
-
-
-
 ---
 layout: two-cols-header
 
@@ -9009,13 +9374,13 @@ layout: two-cols-header
 
 输出一个数，表示n的最小因数（大于1）
 
-【样例输入】
 
+```[输入样例]{lines:false}
 8
-
-【样例输出】
-
+```
+```[输出样例]{lines:false}
 2
+```
 
 ::right::
 
@@ -9155,12 +9520,12 @@ layout: two-cols-header
 如果没有有效数据，输出 no
 
 
-```[样例输入] {lines:false}
+```[输入样例] {lines:false}
 10
 88 -12 95 105 76 59 0 -5 100 102
 ```
 
-```[样例输出] {lines:false}
+```[输出样例] {lines:false}
 5 318 63.60
 ```
 
@@ -9222,12 +9587,6 @@ int main(){
     return 0;
 }
 ```
-
-
-
-
-
-
 
 ---
 layout: two-cols
@@ -9394,9 +9753,6 @@ int main() {
 }
 ```
 
-
-
-
 ---
 layout : two-cols-header
 ---
@@ -9435,11 +9791,6 @@ while (i < 10) {
 ```
 
 
-
-
-
-
-
 ---
 layout: two-cols-header
 ---
@@ -9462,13 +9813,13 @@ layout: two-cols-header
 
 $1 \le m \le 40000$
 
-【样例输入】
 
+```[输入样例]{lines:false}
 1000
-
-【样例输出】
-
+```
+```[输出样例]{lines:false}
 45
+```
 
 ::right::
 
@@ -9562,13 +9913,17 @@ hideInToc: true
 
 如果n是质数输出 "Yes", 否则输出 "No"
 
-【样例输入】
 
+<div class='w-1/2'>
+
+```[输入样例]{lines:false}
 97
-
-【样例输出】
-
+```
+```[输出样例]{lines:false}
 Yes
+```
+
+</div>
 
 ---
 
@@ -9585,13 +9940,16 @@ Yes
 输出一行，包含一个整数，表示这个两位数，如果有多种解，输出最小的一个。
 
 
-【输入样例】
+<div class='w-1/2'>
 
+```[输入样例]{lines:false}
 3 1
+```
+```[输出样例]{lines:false}
+12 
+```
 
-【输出样例】
-
-12
+</div>
 
 <!--
 #include <bits/stdc++.h>
@@ -9633,13 +9991,17 @@ int main(){
 
 一个正整数表示答案。
 
-【输入样例】
 
+<div class='w-1/2'>
+
+```[输入样例]{lines:false}
 2 3
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 997
+```
+
+</div>
 
 <!--
 #include <bits/stdc++.h>
@@ -9679,13 +10041,17 @@ int main(){
 
 一行，1~200所有的“3721”的数
 
-【输入样例】
 
+<div class='w-1/2'>
+
+```[输入样例]{lines:false}
 无
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 8 29 50 71 92 113 134 155 176 197
+```
+
+</div>
 
 <!--
 #include <bits/stdc++.h>
@@ -9719,13 +10085,16 @@ int main(){
 输出一行，包含一个整数，即小于等于 $n$ 的所有与 $7$ 无关的正整数的平方和。
 
 
-【输入 #1】
+<div class='w-1/2'>
 
+```[输入样例]{lines:false}
 21
-
-【输出 #1】
-
+```
+```[输出样例]{lines:false}
 2336
+```
+
+</div>
 
 **提示** 如果是7的倍数或者个位是7或者十位是7，就跳过。否则，将这个数的平方累加起来.
 
@@ -9777,7 +10146,7 @@ layout: two-cols-header
 
 ```c [格式]
 while (条件){
-    需要执行的语句快
+    需要执行的语句块
 }
 ```
 
@@ -9789,11 +10158,16 @@ while (i < 5){
     cout << i << endl;
     i++;
 }
+
+for (int i = 0; i < 5; i++){
+    cout << i << endl;
+}
 ```
+
+::right::
 
 > 千万不要忘记，在循环中使用递增变量(i++)，否则程序将一直执行下去。
 
-::right::
 
 **你有没有想过，为什么我们用字母 i 作为变量名？**
 
@@ -9804,12 +10178,11 @@ int i = 3;
 
 while (i > 0) {
   cout << i << "\n";
-  countdown--;
+  i--;
 }
 
 cout << "Good luck!";
 ```
-
 
 ---
 layout: two-cols-header
@@ -10070,13 +10443,13 @@ layout: two-cols-header
 
 从个位开始按照从低位到高位的顺序依次输出每一位数字。数字之间以一个空格分开。
 
-【输入样例】
 
+```[输入样例]{lines:false}
 123
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 3 2 1
+```
 
 ::right::
 
@@ -10138,7 +10511,7 @@ layout: two-cols-header
 
 ::right::
 
-<div vclick>
+<div v-click>
 
 ```c [题解.cpp]
 int t;
@@ -10159,7 +10532,7 @@ for (int i = 0; i < t; i++){
 }
 ```
 
-> 注意： 在题目中，开始一行输入的T，是表示有多少行数据。因此需要for循环T次。在循环中，每次输入一个数，都要将这个数把数位分解出来，累乘，然后输出累成结果。
+> 注意： 在题目中，开始一行输入的T，是表示有多少行数据。因此需要for循环T次。在循环中，每次输入一个数，都要将这个数把数位分解出来，累乘，然后输出累乘结果。
 
 
 > 这是for循环中套了一个while循环，这玩意叫做循环嵌套。
@@ -10167,7 +10540,6 @@ for (int i = 0; i < t; i++){
 
 
 </div>
-
 
 ---
 layout: two-cols-header
@@ -10292,10 +10664,10 @@ layout: two-cols-header
 
 $1 \le m \le 40000$
 
-```[样例输入] {lines:false}
+```[输入样例] {lines:false}
 1000
 ```
-```[样例输出] {lines:false}
+```[输出样例] {lines:false}
 45
 ```
 
@@ -10381,10 +10753,10 @@ int main(){
 
 <div v-click>
 
-```[样例输入] {lines:false}
+```[输入样例] {lines:false}
 1000
 ```
-```[样例输出] {lines:false}
+```[输出样例] {lines:false}
 45
 ```
 
@@ -10412,7 +10784,7 @@ layout: two-cols-header
 
 所有数字都在int范围内。
 
-```[样例输入]{lines:false}
+```[输入样例]{lines:false}
 3
 2
 1
@@ -10421,7 +10793,7 @@ layout: two-cols-header
 
 ::right::
 
-```[样例输出]{lines:false}
+```[输出样例]{lines:false}
 6
 ```
 
@@ -10460,13 +10832,13 @@ layout: two-cols-header
 
 输出一个整数，表示蜗牛需要多少分钟才能爬到树顶。
 
-【输入样例】
 
+```[输入样例]{lines:false}
 无
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 需要15分钟
+```
 
 ::right::
 
@@ -10485,6 +10857,7 @@ while(sum < 17){
 
 cout << "需要" << n << "分钟";
 ```
+
 </div>
 
 <div v-click>
@@ -10502,6 +10875,7 @@ while(true){
 }
 cout << "需要" << n << "分钟";
 ```
+
 </div>
 
 ---
@@ -10769,12 +11143,15 @@ m 和 k 的值，中间用单个空格隔开
 
 满足条件时，输出YES, 不满足输出 NO。
 
-```[样例输入] {lines:false}
+<div class='w-1/2'>
+
+```[输入样例] {lines:false}
 43833 3
 ```
-```[样例输出] {lines:false}
+```[输出样例] {lines:false}
 YES
 ```
+</div>
 
 **提示：** 先取数位，统计数位中含有3的数量，然后判断含3的数量与19的倍数是否同时成立。
 
@@ -10798,12 +11175,17 @@ YES
 
 $m\le11$
 
-```[样例输入]{lines:false}
+<div class='w-1/2'>
+
+```[输入样例]{lines:false}
 3
 ```
-```[样例输出]{lines:false}
+```[输出样例]{lines:false}
 11
 ```
+
+</div>
+
 <!--
 
 #include <bits/stdc++.h>
@@ -10841,15 +11223,18 @@ int main(){
 
 对于最后一行，输出排数。
 
-【输入样例】
 
+<div class='w-1/2'>
+
+```[输入样例]{lines:false}
 无
-
-【输出样例】
-
+```
+```[输出样例]{lines:false}
 最后一排的座位数：37
-
 排数：12
+```
+
+</div>
 
 <!--
 
@@ -10884,12 +11269,16 @@ int main(){
 
 输出为 1 行，输出字符串里面数字字符的个数。
 
+<div class='w-1/2'>
+
 ```[输入样例] {lines:false}
 Peking University is set up at 1898.
 ```
 ```[输入样例] {lines:false}
 4
 ```
+
+</div>
 
 <!--
 #include<bits/stdc++.h>
@@ -11001,8 +11390,6 @@ layout: two-cols-header
 ---
 
 ### 循环嵌套中变量的变化——车轮大战
-
-
 
 
 ---
@@ -11871,7 +12258,7 @@ void PlaySound(Sound sound);
 void UnloadSound(Sound sound);                                  
 //卸载音频
 ```
-- init: <Speak> initialize </Speak>初始化 vt
+- init: <Speak> initialize </Speak>初始化
 - <Speak> audio </Speak> : 声音 （尤指录音、广播或电子设备传输的声音信号）
 - <Speak> sound </Speak> : 声音，声响（自然界或物体发出的各种声音，如风声、脚步声）
 - <Speak> Device </Speak> : 设备
@@ -12910,19 +13297,7 @@ int main() {
 ```
 
 ---
-layout: center
----
 
-- <Speak>apple</Speak> — 苹果
-- <Speak lang="en-GB">schedule</Speak> — 日程表（英式发音）
-- <Speak text="pronunciation">pronunciation</Speak> — 带音标显示，但只读单词
-
-<!-- 如果你有把 apple.mp3 放在 public/audio/apple.mp3 下，也可以这样用 -->
-- <Speak src="/audio/apple.mp3">apple（真人录音）</Speak>
-
-
-
----
 
 ````md magic-move
 ```js
