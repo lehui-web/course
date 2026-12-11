@@ -1,17 +1,48 @@
 ---
 # try also 'default' to start simple
-theme: dracula
-#theme: nord
-#theme: unicorn
-#theme: neversink
-#theme: apple-basic
 
-# theme: seriph
+#theme: academic #非常好
+#theme: dracula  常用
+#theme: vuetiful  # 很好
+#theme: frankfurt #不错
+
+# 官方主题
+theme: default
+#theme: seriph
+#theme: apple-basic
+#theme: bricks
+#theme: shibainu
+
+# 社区主题
+
+#theme: purplin # 可用
+#theme: unicorn # 可用
+#theme: zhozhoba # 可用
+
+#theme: takahashi # 文字太大
+#theme: mokkapps #颜色太淡 但有标题
+#theme: the unnamed 不可用
+#theme: hep
+#theme: excali-slide # 符号手写
+#theme: mint  # 不喜欢
+
+#theme: neversink
+#theme: ktym4a #不可用
+#theme: nord 不可用
+#theme: vercel 不可用
+#theme: light Icons 不可用
+#theme: eloc 字体太大
+#theme: penguin 不可用
+
+
+
 # colorSchema: light
 
 # random image from a curated Unsplash collection by Anthony
 # like them? see https://unsplash.com/collections/94734566/slidev
 background: https://cover.sli.dev
+
+# background: https://picsum.photos/1920/1080
 # some information about your slides (markdown enabled)
 
 # apply UnoCSS classes to the current slide
@@ -41,7 +72,7 @@ fonts:
   mono: Roboto Mono
 
 # 隐藏控制
-hideNavControls: true
+# hideNavControls: true
 ---
 
 # C++基础篇
@@ -277,11 +308,12 @@ cout << "hello world";
 
 
 ---
-layout: two-cols
+layout: two-cols-header
 ---
 
 ### 3002：【例2.2】你好世界
 
+::left::
 
 【题目描述】
 
@@ -1233,7 +1265,6 @@ int main() {
 
 ---
 layout: two-cols-header
-zoom: 0.93
 ---
 
 ### 3012：练4.1 阿布拉1
@@ -1426,10 +1457,6 @@ hideInToc: true
 ## 挑战
 
 ---
-layout: two-cols-header
----
-
-::left::
 
 ### 20210903 交换输出
 
@@ -1443,6 +1470,8 @@ layout: two-cols-header
 
 一行两个整数b、a，以空格分隔。
 
+<div class='w-1/2'>
+
 ```[输入样例]{lines:false}
 123 12345654321
 ```
@@ -1451,7 +1480,8 @@ layout: two-cols-header
 12345654321 123
 ```
 
-::right::
+</div>
+
 
 
 ---
@@ -1762,13 +1792,11 @@ a
 
 #### bool 类型的声明与输出
 
-```cpp
-
+```c
 bool a = false;
 cout << a << endl;
 bool b = true;
 cout << b << endl;
-
 ```
 
 ```text [输出]
@@ -2594,10 +2622,12 @@ cout << "----------" << endl;
 ```
 
 ---
-layout: two-cols
+layout: two-cols-header
 ---
 
 ### 取数位
+
+::left::
 
 <br>
 
@@ -3135,14 +3165,16 @@ int main(){
 
 <br>
 
-<img src="/image/02/A.png"  class="w-15"/>
+<img src="/image/02/digit.png"  class="w-80/100"/>
+<img src="/image/02/upper.png"  class="w-100/8"/>
+<img src="/image/02/lower.png"  class="w-1/1"/>
 
 <br>
 
 - ASCII 码实际上就是用数字表示字符，例如用数字 65 表示 字符 A
 - 只需要掌握数字、大写字母、小写字母
 - 不需要记住他们所表示的ASCII码，只需要记住它们的顺序。数字——>小写字母——>大写字母
-- 
+  
 
 
 
@@ -3369,7 +3401,6 @@ layout: two-cols
 ### 3046：练9.3 加四密码
 
 
-
 【题目描述】
 
 要将 China译成密码，译码规律是：用原来字母后面的第 4个字母代替原来的字母．例如，字母 A后面第 4个字母是 E。E代替 A。因此，China应译为 Glmre。
@@ -3385,6 +3416,7 @@ layout: two-cols
 输出加密后的结果。
 
 ::right::
+
 
 ```[输入样例]{lines:false}
 China
@@ -10122,7 +10154,7 @@ int main(){
 ---
 layout: cover
 class: text-left
-background: /image/while1.jpg
+background: /image/while1.jpeg
 ---
 
 
@@ -11376,15 +11408,46 @@ layout: two-cols-header
 
 
 ---
+layout: two-cols-header
+---
 
 ### 梦中梦
 
 进入第一层梦境，然后再进入第二层梦境，然后再进入第三层梦境。如果你想醒来，必须先结束第三层梦境，返回到第二层，然后结束第二层梦境，再返回第一层梦境，最后醒来。
 
+这与循环嵌套的执行结构是一样的，但在我们编程中的循环，主要研究双层循环。多次循环不是没有，用的相对比较少。等我们都掌握了，再去研究多层循环。
 
-《盗梦空间》
+::left::
 
-这与循环嵌套的执行结构是一样的。
+<img src='/image/dream.webp'>
+
+
+::right::
+
+```c [嵌套循环]
+for (int i = 0; i < 2; i++){
+    cout << "你真是个小天才" << endl;
+    for (int j = 0; j < 2; j++){
+        cout << "你说的没错！" << endl;
+    }
+    cout << endl;
+}
+```
+
+<v-click>
+
+```{lines:false}
+你真是个小天才
+你说的没错！
+你说的没错！
+
+你真是个小天才
+你说的没错！
+你说的没错！
+```
+</v-click>
+
+
 
 
 ---
@@ -13297,18 +13360,1009 @@ int main() {
 ```
 
 ---
+layout: cover
+background: https://cover.sli.dev
+class: text-center
+---
 
-
-````md magic-move
-```js
-console.log(`Step ${1}`)
-```
-```js
-console.log(`Step ${1 + 1}`)
-```
-```ts
-console.log(`Step ${3}` as string)
-```
-````
+# 2026年莱西市比赛试题
 
 ---
+layout: cover
+background: https://cover.sli.dev
+class: text-center
+---
+
+## 3、4 年级组
+
+---
+layout: two-cols
+---
+
+### 第一题：体育测试
+
+
+每学期的体育测试会在周四举行，华华同学的跑步项目是弱点，他准备从周一开始每天进行跑步训练，以下是华华同学运动手表所记录的每天跑步训练的时间，请你计算出他的训练总时长，并且转为固定的格式打印出来。
+
+【输入格式】
+
+一行包含三个正整数a1，a2，a3，每个数字之间使用空格作为间隔，表示华华同学每天的运动时长（总时长不超过$10^9$）。
+
+【输出格式】
+
+一行按照小时、分钟、秒的格式输出 。
+
+```[输入样例1]{lines:false}
+357 416 460
+```
+```[输出样例 1] {lines:false}
+运动总时长0小时20分钟33秒
+```
+
+::right::
+
+<v-click>
+
+```c [题解]
+#include <bits/stdc++.h>
+using namespace std;
+int main(){
+    int a1, a2, a3;
+    cin >> a1 >> a2 >> a3;
+
+    int sum =  a1 + a2 + a3;
+    int s = sum % 60;
+    sum = sum / 60;
+
+    int m = sum % 60;
+    sum = sum / 60;
+
+    int h = sum % 60;
+    
+    cout << "运动总时长" << h << "小时" << m << "分钟" << s << "秒";
+
+
+    return 0;
+}
+```
+
+</v-click>
+
+---
+layout: two-cols
+zoom: 0.8
+---
+
+### 第二题：冰淇淋
+
+
+小檀的冰淇淋被人吃掉了，现在有三个怀疑对象分别是：1号 、2号和3号。
+
+现在有两位目击者，小R和小S。小R 记得 A 号不是犯人，小S记得 B 号不是犯人。
+
+请根据两位目击者的记忆，判断是否可以唯一确定怀疑对象。如果可以确定，请输出该人的编号，无法确定输出 -1。
+
+【输入格式】
+
+一行两个正整数A和B（1 ≤  A，B ≤ 3），表示两位目击者的记忆。
+
+【输出格式】
+
+如果可以根据两位目击者的记忆唯一识别出怀疑对象，则输出该人的编号；否则，输出 -1。
+
+
+```[输入样例1] {lines:false}
+1 2
+```
+
+
+```[输出样例1] {lines:false}
+3 
+```
+
+```[输入样例2] {lines:false}
+3 1
+```
+
+```[输出样例2] {lines:false}
+2
+```
+
+::right::
+
+
+```[输入样例3] {lines:false}
+2 2 
+```
+
+```[输出样例3] {lines:false}
+-1
+```
+
+<v-click>
+
+```c
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int a, b;
+    cin >> a >> b;
+    bool ok[4] = {0, 1, 1, 1};
+    ok[a] = 0;
+    ok[b] = 0;
+    int ans = -1, cnt = 0;
+    for (int i = 1; i <= 3; ++i) {
+        if (ok[i]) {
+            cnt++;
+            ans = i;
+        }
+    }
+    if (cnt == 1) cout << ans << endl;
+    else cout << -1 << endl;
+    return 0;
+}
+
+```
+</v-click>
+
+---
+layout: two-cols
+---
+
+### 第三题：难题
+
+
+食堂采购员去集市上购买餐具，在买餐碗的时候遇到了难题。货架上有 2 种餐碗：大碗和小碗，而买的碗要正好花光带的钱，两种碗都要买，并且买的两种碗的数量都必须是偶数。请你编程计算，有几种购买方案。
+
+【输入格式】
+
+输入三个正整数，分别代表了采购员带的钱的数量，大碗的价格，小碗的价格。
+
+数据范围：三个正整数的范围不超过$2×10^9$
+
+【输出格式】
+
+输出所有的购买方案，每行一个方案，先输出大碗的采购数，再输出小碗的采购数，如果没有可以购买的方案，就不输出。
+
+
+```[输入样例] {lines:false}
+100 20 10
+```
+
+```[输出样例] {lines:false}
+2 6
+4 2
+```
+
+<v-click>
+
+```c[题解]
+
+```
+
+</v-click>
+
+---
+layout: two-cols
+---
+
+### 第四题：巨大数
+
+在一片遥远的数字王国里，存在着一种称为“巨大数”的神秘数字，它的长度可以达到 100 位之巨。数学国王下达了一个任务，希望找到一位智者能够揭示这个 “巨大数” 内部各个数字之和的秘密。你作为那位传说中的智者，现在就要开始你的任务，揭开 “巨大数” 的秘密。
+
+【输入格式】
+
+一行输入，包含一个非常大的正整数，其位数不超过 100 位。
+
+【输出格式】
+
+输出一个整数，即这个数字各个位上的数字和。
+
+```[输入样例 1] {lines:false}
+3521
+```
+
+```[输出样例1] {lines:false}
+11
+```
+
+::right::
+
+```[输入样例 2] {lines:false}
+111111111111111111111111111111
+```
+
+```[输出样例 2] {lines:false}
+30
+```
+
+<v-click>
+
+```c {lines:false}
+
+
+```
+
+</v-click>
+
+
+---
+layout: cover
+background: https://cover.sli.dev
+class: text-center
+---
+
+## 5、6 年级组
+
+---
+layout: two-cols
+zoom: 0.85
+---
+
+### 第一题：买菜 【crrot.cpp】
+
+晓晓帮助妈妈外出买菜，路过一家专门销售胡萝卜的商店。这家商店每颗胡萝卜售价为 X 元。然而，如果一次购买超过A颗胡萝卜，第 (A+1) 颗以及之后的胡萝卜售价为每颗 Y 元。（保证 Y < X。请参阅示例输入/输出1以获得清晰说明。）
+
+计算购买 N 颗胡萝卜所需的金额并按照要求打印输出。
+
+【输入格式】
+
+以下格式从标准输入中给出：N A X Y。（$1≤N≤10^5，1≤A≤10^5，1≤Y<X≤100$，输入所有值均为整数）
+
+【输出格式】
+
+打印购买 N 颗胡萝卜所需的金额（以整数形式）。
+```[输入样例] {lines:false}
+5 3 20 15 
+```
+
+```[输出样例] {lines:false}
+90
+```
+
+```[输入样例] {lines:false}
+10 10 100 1
+```
+
+```[输出样例] {lines:false}
+1000
+```
+
+::right::
+
+示例输出 1
+
+你需要为第 1 到第 3 个胡萝卜的每一个支付 20 元，并为第 4 和第 5 个胡萝卜的每一个支付 15 元。
+因此，你总共需要为这 5 个胡萝卜支付 20+20+20+15+15=90 元。
+
+<v-click>
+
+```c [carrot.cpp]
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    
+    int n, a, x, y;
+    cin >> n >> a >> x >> y;
+    int sum;
+    if (n <= a) {
+        sum = n * x;
+    } else {
+        sum = a * x + (n - a) * y;
+    }
+    cout << sum << endl;
+    return 0;
+}
+```
+
+</v-click>
+
+---
+layout: two-cols
+---
+
+### 第二题：卡普列加数【kplj.cpp】
+
+印度数学家卡普列加在一次旅行中，遇到猛烈的暴风雨，他看到路边一块牌子被劈成了两半，一半上写着30，另一半写着25。这时，他忽然发现30+25=55，55²=3025，把劈成两半的数加起来，再平方，正好是原来的数字。从此他就专门搜集这类数字，按照第一个发现者的名字，这种怪数被命名为“卡普列加数”或“雷劈数”或“卡布列克怪数”，也叫“分和累乘再现数”。
+
+请你编写代码判断一个四位正整数是否属于卡普列加数
+
+【输入格式】
+
+输入一行，一个正整数  N 。
+
+【输出格式】
+
+输出一行，Yes 或者 No。
+
+```[输入样例1] {lines:false}
+3025
+```
+
+```[输出样例1] {lines:false}
+Yes
+```
+
+::right::
+
+```[输入样例2] {lines:false}
+1000
+```
+
+```[输出样例2] {lines:false}
+No
+```
+
+<v-click>
+
+```c[kplj.cpp]
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    
+    int n;
+    cin >> n;
+    int left = n / 100;
+    int right = n % 100;
+    if ((left + right) * (left + right) == n) {
+        cout << "Yes" << endl;
+    } else {
+        cout << "No" << endl;
+    }
+    return 0;
+}
+```
+
+</v-click>
+
+---
+layout: two-cols
+zoom: 0.9
+---
+
+### 第三题：魔法石【magic.cpp】
+
+在一个古老的魔法世界中，魔法师们使用特殊的魔法石来进行双人传送。每块魔法石有其特定的能量值。为了成功传送，两位魔法师必须站在不同的魔法石上，且这两块魔法石的能量值之和必须是 3 的倍数或 7 的倍数。例如：
+
+魔法石能量值为 2 和 4 的两位魔法师可以成功传送；
+
+魔法石能量值为 2 和 5 的两位魔法师也可以成功传送；
+
+但是能量值为 3 和 14 的两位魔法师则不能成功传送。
+
+现在，魔法学院想要知道，在给定的 n(1≤n≤100) 块魔法石中（能量值分别为 1,2,…,n），有多少种不同的魔法师传送配对方式。
+
+【输入格式】
+
+一行一个整数 n，代表魔法学院拥有的魔法石的数量。
+
+【输出格式】
+
+一行一个整数，表示在能量值为 1 到 n 的魔法石中，有效的魔法师传送配对方式的总数。
+
+```[输入样例 1]{lines:false}
+6
+```
+
+```[输出样例 1] {linse:false}
+8
+```
+
+::right::
+
+提示
+有效的传送配对方式有 (1,2),(1,5),(1,6),(2,4),(2,5),(3,4),(3,6),(4,5),共 8 种。
+
+
+<v-click>
+
+```c [magic.cpp]
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int n;
+    cin >> n;
+    int cnt = 0;
+    for (int i = 1; i <= n; i++) {
+        for (int j = i + 1; j <= n; j++) {
+            int sum = i + j;
+            if (sum % 3 == 0 || sum % 7 == 0) {
+                cnt++;
+            }
+        }
+    }
+    cout << cnt << endl;
+    return 0;
+}
+```
+
+</v-click>
+
+---
+layout: two-cols
+zoom: 0.8
+---
+
+### 第四题：机器人 【robot.cpp】atcoder
+
+学校的的科创社团设计了一个移动机器人，只需要给机器人一个长度为 N 的字符串 T = t1t2…tN，由字母 S 和 R 组成。机器人将按照以下的方式进行移动，对于每个 i = 1,2,…,N，按顺序执行：
+
+- 如果 ti = S，机器人会在当前方向上前进 1 个单位的距离。
+- 如果 ti = R，机器人的位置不变， 但方向会按照顺时针旋转 90 度。因此，机器人的方向变化如下：
+- 如果旋转前是面向东（即x轴的正方向），旋转后将面向南（即 y轴的负方向）
+- 如果旋转前是面向南（即y轴的负方向），旋转后将面向西（即 x轴的负方向）
+- 如果旋转前是面向西（即x轴的负方向），旋转后将面向北（即 y轴的正方向）
+- 如果旋转前是面向北（即y轴的正方向），旋转后将面向东（即 x轴的正方向）
+  
+请计算机器人完成输入的所有步骤后，打印出机器人所在的坐标数值
+
+注：在一个 x y 平面上。x 轴的正方向是向东，x 轴的负方向是向西，y 轴的正方向是向北，y 轴的负方向是向南。机器人的初始位置是点(0,0)，面向东（即 x 轴的正方向）。
+
+【输入格式】
+
+输入按照以下格式从标准输入中给出（$1≤N≤10^5$）
+
+::right::
+
+N
+
+T
+
+【输出格式】
+
+打印机器人所在的坐标 (x,y)，两者之间用空格隔开。
+
+```[输入样例] {lines:false}      
+4         
+SSRS
+```
+
+```[输出样例] {lines:false}
+2 -1
+```
+
+<v-click>
+
+```c [robot.cpp]{maxHeight:'380px'}
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int n;
+    string s;
+    cin >> n >> s;
+    int dx[] = {1, 0, -1, 0};
+    int dy[] = {0, -1, 0, 1};
+    int dir = 0;
+    int x = 0, y = 0;
+    for (int i = 0; i < n; i++) {
+        char c = s[i];
+        if (c == 'S') {
+            x += dx[dir];
+            y += dy[dir];
+        } else {
+            dir = (dir + 1) % 4;
+        }
+    }
+    cout << x << " " << y << endl;
+    return 0;
+}
+```
+
+</v-click>
+
+
+---
+layout: cover
+background: https://cover.sli.dev
+class: text-center
+---
+
+## 7 年级组以上组
+
+
+---
+layout: two-cols-header
+---
+
+::left::
+
+### 第一题：文档编辑
+
+在使用计算机编辑文档时，Ctrl和F键的组合可以快捷地使用查找和替换功能，接下来请按照要求设计一个拥有查找和替换功能的代码程序。
+1. 程序可以区分是进行查找任务还是替换任务
+2. 查找功能可以打印出查找到的个数
+3. 使用替换功能会打印出替换后的结果
+
+【输入格式】
+
+输入三行内容，
+
+第1 行一个整数 X ，为1时进行查找功能，为2时进行替换功能
+
+第2行一个字符串(长度不超过 200 个字符，无空格)，
+
+第3 行包含以空格分隔的两个字符A 和 B ，X是1时打印出A的个数，X是2时将原文中所有的字符 A 都替换成字符 B ，注意：区分大小写字母。
+
+::right::
+
+【输出格式】
+
+一行，按照要求打印出结果。
+
+```[输入样例] {lines:false}
+1
+abcdef
+c ?
+```
+
+```[输出样例] {lines:false}
+1
+```
+
+```[输入样例] {lines:false}
+2
+abcdef
+c ?
+```
+
+```[输出样例] {lines:false}
+ab?def
+```
+
+
+<a href="http://ybt.ssoier.cn:8088/problem_show.php?pid=2046">
+  原题链接 【信息学奥赛一本通·2046】
+</a>
+
+
+---
+layout: two-cols-header
+---
+
+### 第一题 文档编辑题解
+
+::left::
+
+```c [题解] {maxHeight:'450px'}
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+   
+    int x;
+    string s;
+    char a, b;
+    cin >> x >> s >> a >> b;
+
+    if (x == 1) {
+        int cnt = 0;
+        for (int i = 0; i < s.size(); i++) {
+            if (s[i] == a) {
+                cnt++;
+            }
+        }
+        cout << cnt << endl;
+    } else {
+        for (int i = 0; i < s.size(); i++) {
+            if (s[i] == a) {
+                s[i] = b;
+            }
+        }
+        cout << s << endl;
+    }
+    return 0;
+}
+```
+
+::right::
+
+```[输入样例] {lines:false}
+1
+abcdef
+c ?
+```
+
+```[输出样例] {lines:false}
+1
+```
+
+```[输入样例] {lines:false}
+2
+abcdef
+c ?
+```
+
+```[输出样例] {lines:false}
+ab?def
+```
+
+---
+layout: two-cols-header
+---
+
+### 第二题：路线
+
+::left::
+
+在动物界中蚂蚁主要靠信息素气味导航，同时结合视觉记忆、太阳定位等方式综合寻路。‌简单说就是边走边留气味记号，再顺着气味回去，还能靠天空光线和沿途景物辅助定位，科学家受蚂蚁启发，提出蚁群算法（ACO），用于求解最优路径问题，如卡车运输路线、航班调度、军事机器人制导等。现在有一个二维平面，在这个二维平面中蚁群留下了 N 个带有信息素的标记点，第 i 个点(1 ≤ i ≤ N) 的坐标是 (xi , yi)。请求出 2 个信息点之间最近的距离是多少‌‌。
+
+【输入格式】
+
+输入第一行包含一个整数 N，表示点的数量。
+
+接下来的 N 行，每行包含两个整数$x_i$和 $y_i$ ，表示第 i 个点的坐标。
+
+【输出格式】
+
+一行，输出最近的距离，保留10位小数。
+
+::right::
+
+```[输入样例] {liens:false}
+4
+0 1
+2 0
+2 3
+3 1
+```
+
+```[输出样例] {lines:false}
+1.4142135624
+```
+
+数据范围
+2 ≤ N ≤ 2000。
+
+$0 ≤ x_i , y_i ≤ 10^6$。
+
+
+---
+layout: two-cols-header
+---
+
+### 第二题：路线题解
+
+::left::
+
+```c [题解] {maxHeight:'450px'}
+#include <bits/stdc++.h>
+using namespace std;
+
+const int MAXN = 2005;
+int x[MAXN], y[MAXN];
+
+int main() {
+   
+    int n;
+    cin >> n;
+    for (int i = 0; i < n; i++) {
+        cin >> x[i] >> y[i];
+    }
+
+    double min_dist;
+    for (int i = 0; i < n; i++) {
+        for (int j = i + 1; j < n; j++) {
+            long long dx = x[i] - x[j];
+            long long dy = y[i] - y[j];
+            double dist = dx * dx + dy * dy;
+            if (dist < min_dist || i == 0) {
+                min_dist = dist;
+            }
+            cout << min_dist << endl;
+        }
+    }
+    // 保留10位小数
+    printf("%.10f\n", sqrt(min_dist));
+    return 0;
+}
+```
+
+::right::
+
+```[输入样例] {liens:false}
+4
+0 1
+2 0
+2 3
+3 1
+```
+
+```[输出样例] {lines:false}
+1.4142135624
+```
+
+数据范围
+2 ≤ N ≤ 2000。
+
+$0 ≤ x_i , y_i ≤ 10^6$。
+
+---
+layout: two-cols-header
+---
+
+::left::
+
+### 第三题：货物
+
+有一个每天都有 N 件货物进入的仓库，老张是这名仓库的管理员，老张负责的工作是整理仓库中的货物，他每次找到两件货物后就将其打包在一起然后放入货箱中，最后交给运输人员进行运输，而今天老张接到了一个临时的任务，需要他找到重量为 M 的货物进行打包，请你帮助老张完成今天的任务。‌
+
+【输入格式】
+
+第一行是整数 N(0 < N ≤ 100,000)，表示有 N 件货物。
+
+第二行是 N 个整数，代表货物的重量。整数的范围是在 0 到 108之间。
+
+第三行是一个整数 M(0 ≤ M ≤ 230)，表示需要得到的和。
+
+::right::
+
+【输出格式】
+
+若存在和为 M 的数对，输出两个整数，小的在前，大的在后，中间用单个空格隔开。
+
+若有多个数对满足条件，选择数对中较小的数更小的一对。
+
+若找不到符合要求的数对，输出一行 No。
+
+```[输入样例]{lines:false}
+4
+2 5 1 4
+6
+```
+
+```[输出样例]{lines:false}
+1 5
+```
+
+<a href="https://bas.ssoier.cn/ide1.php?pid=3330">
+  原题链接 【编启蒙题库 3330】
+</a>
+
+
+---
+layout: two-cols-header
+---
+
+### 第三题：货物 题解
+
+::left::
+
+```c [题解] {maxHeight: '450px'}
+#include<bits/stdc++.h>
+using namespace std;
+const int N = 10e5;
+int a[N];
+int main(){
+	
+	int n, m;
+	cin >> n;
+	for (int i = 0; i < n; i++) cin >> a[i];
+	
+	cin >> m;
+	
+	sort(a, a+n);
+	
+	int left = 0, right = n-1;
+	while(left < right){
+		if (a[left] + a[right] > m) right--;
+		else if (a[left] + a[right] < m) left++;
+		else {
+			cout << a[left] << " " << a[right];
+			return 0;
+		}
+	}
+	
+	cout << "No";
+	
+	return 0;
+}
+```
+
+::right::
+
+```[输入样例]{lines:false}
+4
+2 5 1 4
+6
+```
+
+```[输出样例]{lines:false}
+1 5
+```
+
+
+
+---
+layout: two-cols-header
+zoom: 0.7
+---
+
+::left::
+
+### 第四题：水果
+
+明明水果店里摆放着一排 N 个水果。有香蕉和苹果两种水果，从左到右依次用正整数 1,2,…,N 编号。明明把连续排在一起的同一种水果称为一“堆”。
+
+明明要把这一排水果挑到若干个果篮里，具体方法是：
+
+每次都把每一个“堆”中最左边的水果同时挑出，组成一个果篮。重复这个操作，直到这一排的水果都用完。
+
+注意，每次挑完一个果篮后，“堆”可能会发生变化。比如两个香蕉“堆”之间的唯一苹果被挑走后，两个香蕉“堆”就变成了一个“堆”。请帮明明计算每个果篮里包含的水果。
+
+【输入格式】
+
+第一行，包含一个正整数 N（1 ≤ N ≤ 2×105），表示水果的数量。
+
+第二行，包含 N 个空格分隔的整数，其中第 i 个数表示编号为 i 的水果的种类，1 代表香蕉，0 代表苹果。
+
+【输出格式】
+
+输出若干行。第 i 行表示第 i 次挑出的水果组成的果篮。
+
+从小到大排序输出该果篮中所有水果的编号，每两个编号之间用一个空格分隔。
+
+
+
+```[输入样例1] {lines:false}
+12
+1 1 0 0 1 1 1 0 1 1 0 0
+```
+
+::right::
+
+```[输出样例1] {lines:false}
+1 3 5 8 9 11
+2 4 6 12
+7
+10
+```
+
+```[输入样例2] {lines:false}
+20
+1 1 1 1 0 0 0 1 1 1 0 0 1 0 1 1 0 0 0 0
+```
+
+```[输出样例2] {lines:false}
+1 5 8 11 13 14 15 17
+2 6 9 12 16 18
+3 7 10 19
+4 20
+```
+
+【样例解释】
+
+这是第一组数据的样例说明。
+
+所有水果一开始的情况是 [1,1,0,0,1,1,1,0,1,1,0,0]，一共有 6个块。
+
+在第一次挑水果组成果篮的过程中，编号为 1,3,5,8,9,11的水果被挑了出来。
+
+之后剩下的水果是 [1,0,1,1,1,0]，一共 4个块。
+
+在第二次挑水果组成果篮的过程中，编号为 2,4,6,12的水果被挑了出来。
+
+之后剩下的水果是 [1,1]，只有 1个块。
+
+在第三次挑水果组成果篮的过程中，编号为 7的水果被挑了出来。
+
+最后剩下的水果是 [1]，只有 1个块。
+
+在第四次挑水果组成果篮的过程中，编号为 10的水果被挑了出来。
+
+
+---
+
+### 演示动画
+
+<br>
+
+<FruitBasket />
+
+---
+layout: two-cols
+---
+
+### 第四题： 水果题解
+
+```c [题解] {maxHeight:'450px'}
+#include <bits/stdc++.h>
+using namespace std;
+
+const int MAXN = 2e5 + 5;
+
+int fruit[MAXN];       // 水果种类：1香蕉，0苹果
+int leftNode[MAXN];    // 当前水果左边的水果编号
+int rightNode[MAXN];   // 当前水果右边的水果编号
+
+int basket[MAXN];      // 当前果篮（本轮要取出的水果）
+int nextBasket[MAXN];  // 下一轮果篮
+
+int main(){
+    int n;
+    cin >> n;
+
+    // 设置边界
+    fruit[0] = -1;
+    fruit[n + 1] = -1;
+
+    // 读取水果，并建立双向链表
+    int basketSize = 0;
+
+    for (int i = 1; i <= n; i++){
+        cin >> fruit[i];
+
+        leftNode[i] = i - 1;
+        rightNode[i] = i + 1;
+
+        // 找到每一堆水果的最左边位置
+        if (fruit[i] != fruit[i - 1]){
+            basket[++basketSize] = i;
+        }
+    }
+
+    // 不断挑选水果，直到全部取完
+    while (basketSize > 0) {
+        int nextSize = 0;
+
+        // 遍历当前果篮中的水果
+        for (int i = 1; i <= basketSize; i++){
+            int current = basket[i];
+
+            // 输出当前取出的水果编号
+            if (i > 1) cout << " ";
+            cout << current;
+
+            // 找到当前水果的左右邻居
+            int left = leftNode[current];
+            int right = rightNode[current];
+
+            // 从双向链表中删除当前水果
+            rightNode[left] = right;
+            leftNode[right] = left;
+
+            // 判断右边的水果是否成为新一堆的最左边水果
+            if (fruit[current] == fruit[right] && fruit[left] != fruit[right]) {
+                nextBasket[++nextSize] = right;
+            }
+        }
+
+        cout << endl;
+
+        // 准备下一轮果篮
+        for (int i = 1; i <= nextSize; i++){
+            basket[i] = nextBasket[i];
+        }
+
+        basketSize = nextSize;
+    }
+
+    return 0;
+}
+
+```
+
+::right::
+
+```[输出样例1] {lines:false}
+1 3 5 8 9 11
+2 4 6 12
+7
+10
+```
+
+```[输入样例2] {lines:false}
+20
+1 1 1 1 0 0 0 1 1 1 0 0 1 0 1 1 0 0 0 0
+```
+
+```[输出样例2] {lines:false}
+1 5 8 11 13 14 15 17
+2 6 9 12 16 18
+3 7 10 19
+4 20
+```

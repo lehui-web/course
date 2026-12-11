@@ -8,21 +8,17 @@
     "export": "slidev export"
   },
   "dependencies": {
-    "@slidev/cli": "^52.18.0",
-    "@slidev/theme-apple-basic": "^0.25.1",
-    "@slidev/theme-bricks": "^0.25.0",
-    "@slidev/theme-default": "latest",
-    "@slidev/theme-seriph": "latest",
-    "slidev-theme-dracula": "^0.2.5",
-    "slidev-theme-mint": "^0.1.0",
+    "@slidev/cli": "^53.2.1",
+    "@slidev/theme-default": "^0.25.0",
+    "slidev-theme-academic": "^3.0.1",
+    "slidev-theme-frankfurt": "^1.1.1",
     "slidev-theme-neversink": "^0.4.1",
-    "slidev-theme-nord": "^0.0.6",
-    "slidev-theme-unicorn": "^1.1.2",
-    "slidev-theme-zhozhoba": "^1.0.0",
+    "slidev-theme-vuetiful": "^0.3.1",
     "vue": "^3.5.33"
   },
   "devDependencies": {
     "@alvarosabu/ui": "^3.1.0",
+    "@iconify-json/mdi": "^1.2.3",
     "vite-svg-loader": "^5.1.1"
   }
 }

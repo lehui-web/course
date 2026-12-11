@@ -13,3 +13,18 @@
   right: 20px !important;
   width: 300px !important; /* 根据需要调整图片宽度 */
 }
+
+/* 隐藏 Frankfurt 主题顶部的进度圆点导航栏 */
+.slidev-layout > header,
+header.fixed {
+  display: none !important;
+}
+
+/* 隐藏 Frankfurt 主题底部的三栏页脚 */
+.slidev-layout > footer,
+footer.fixed {
+  display: none !important;
+}
+
+
+
