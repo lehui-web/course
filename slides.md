@@ -13379,7 +13379,7 @@ class: text-center
 layout: two-cols
 ---
 
-### 第一题：体育测试
+### 第一题：体育测试【pe.cpp】
 
 
 每学期的体育测试会在周四举行，华华同学的跑步项目是弱点，他准备从周一开始每天进行跑步训练，以下是华华同学运动手表所记录的每天跑步训练的时间，请你计算出他的训练总时长，并且转为固定的格式打印出来。
@@ -13403,7 +13403,7 @@ layout: two-cols
 
 <v-click>
 
-```c [题解]
+```c [pe.cpp]
 #include <bits/stdc++.h>
 using namespace std;
 int main(){
@@ -13433,7 +13433,7 @@ layout: two-cols
 zoom: 0.8
 ---
 
-### 第二题：冰淇淋
+### 第二题：冰淇淋【ice.cpp】
 
 
 小檀的冰淇淋被人吃掉了，现在有三个怀疑对象分别是：1号 、2号和3号。
@@ -13481,7 +13481,7 @@ zoom: 0.8
 
 <v-click>
 
-```c
+```c [ice.cpp]
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -13510,7 +13510,7 @@ int main() {
 layout: two-cols
 ---
 
-### 第三题：难题
+### 第三题：难题 【hard.cpp】
 
 
 食堂采购员去集市上购买餐具，在买餐碗的时候遇到了难题。货架上有 2 种餐碗：大碗和小碗，而买的碗要正好花光带的钱，两种碗都要买，并且买的两种碗的数量都必须是偶数。请你编程计算，有几种购买方案。
@@ -13547,7 +13547,7 @@ layout: two-cols
 layout: two-cols
 ---
 
-### 第四题：巨大数
+### 第四题：巨大数 【large.cpp】
 
 在一片遥远的数字王国里，存在着一种称为“巨大数”的神秘数字，它的长度可以达到 100 位之巨。数学国王下达了一个任务，希望找到一位智者能够揭示这个 “巨大数” 内部各个数字之和的秘密。你作为那位传说中的智者，现在就要开始你的任务，揭开 “巨大数” 的秘密。
 
@@ -13579,7 +13579,7 @@ layout: two-cols
 
 <v-click>
 
-```c {lines:false}
+```c [large.cpp] {lines:false}
 
 
 ```
@@ -13747,7 +13747,7 @@ zoom: 0.9
 6
 ```
 
-```[输出样例 1] {linse:false}
+```[输出样例 1] {lines:false}
 8
 ```
 
@@ -13871,7 +13871,7 @@ layout: two-cols-header
 
 ::left::
 
-### 第一题：文档编辑
+### 第一题：文档编辑【edit.cpp】
 
 在使用计算机编辑文档时，Ctrl和F键的组合可以快捷地使用查找和替换功能，接下来请按照要求设计一个拥有查找和替换功能的代码程序。
 1. 程序可以区分是进行查找任务还是替换任务
@@ -13924,11 +13924,11 @@ ab?def
 layout: two-cols-header
 ---
 
-### 第一题 文档编辑题解
+### 第一题 文档编辑题解【edit.cpp】
 
 ::left::
 
-```c [题解] {maxHeight:'450px'}
+```c [edit.cpp] {maxHeight:'450px'}
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -13985,7 +13985,7 @@ ab?def
 layout: two-cols-header
 ---
 
-### 第二题：路线
+### 第二题：路线【route.cpp】
 
 ::left::
 
@@ -14025,11 +14025,11 @@ $0 ≤ x_i , y_i ≤ 10^6$。
 layout: two-cols-header
 ---
 
-### 第二题：路线题解
+### 第二题：路线题解 【route.cpp】
 
 ::left::
 
-```c [题解] {maxHeight:'450px'}
+```c [route.cpp] {maxHeight:'450px'}
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -14087,7 +14087,7 @@ layout: two-cols-header
 
 ::left::
 
-### 第三题：货物
+### 第三题：货物【goods.cpp】
 
 有一个每天都有 N 件货物进入的仓库，老张是这名仓库的管理员，老张负责的工作是整理仓库中的货物，他每次找到两件货物后就将其打包在一起然后放入货箱中，最后交给运输人员进行运输，而今天老张接到了一个临时的任务，需要他找到重量为 M 的货物进行打包，请你帮助老张完成今天的任务。‌
 
@@ -14128,11 +14128,11 @@ layout: two-cols-header
 layout: two-cols-header
 ---
 
-### 第三题：货物 题解
+### 第三题：货物 题解【goods.cpp】
 
 ::left::
 
-```c [题解] {maxHeight: '450px'}
+```c [goods.cpp] {maxHeight: '450px'}
 #include<bits/stdc++.h>
 using namespace std;
 const int N = 10e5;
@@ -14175,8 +14175,6 @@ int main(){
 1 5
 ```
 
-
-
 ---
 layout: two-cols-header
 zoom: 0.7
@@ -14184,7 +14182,7 @@ zoom: 0.7
 
 ::left::
 
-### 第四题：水果
+### 第四题：水果【fruit.cpp】
 
 明明水果店里摆放着一排 N 个水果。有香蕉和苹果两种水果，从左到右依次用正整数 1,2,…,N 编号。明明把连续排在一起的同一种水果称为一“堆”。
 
@@ -14267,9 +14265,9 @@ zoom: 0.7
 layout: two-cols
 ---
 
-### 第四题： 水果题解
+### 第四题： 水果题解 【fruit.cpp】
 
-```c [题解] {maxHeight:'450px'}
+```c [fruit.cpp] {maxHeight:'450px'}
 #include <bits/stdc++.h>
 using namespace std;
 
