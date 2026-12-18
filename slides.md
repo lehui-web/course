@@ -99,7 +99,7 @@ hideInToc: true
 ---
 layout: cover
 class: text-left
-background: image/shuxun.jpg
+background: ./image/shuxun.jpg
 ---
 
 # 第一章 顺序结构
@@ -4028,7 +4028,7 @@ hideInToc: true
 
 ---
 layout: cover
-background: /image/yuxiongzhang.jpg
+background: ./image/yuxiongzhang.jpg
 class: text-left
 ---
 
@@ -6908,7 +6908,7 @@ hideInToc: true
 ---
 layout: cover
 class: text-left
-background: image/qiantaowanlu.jpg
+background: ./image/qiantaowanlu.jpg
 ---
 
 ## 第3节 循环中的判断
@@ -7643,7 +7643,7 @@ hideInToc: true
 ---
 layout: cover
 class: text-center
-background: /image/top.jpg
+background: ./image/top.jpg
 ---
 
 ## 第4节 极值
@@ -8083,7 +8083,7 @@ int main(){
 
 ---
 layout: cover
-background: /image/shudaonan.jpg
+background: ./image/shudaonan.jpg
 class: text-center
 hideInToc: true
 ---
@@ -8180,7 +8180,7 @@ hideInToc: true
 ---
 layout: cover
 class: text-left
-background: /image/naren.jpg
+background: ./image/naren.jpg
 ---
 
 ## 第5节 枚举法 很暴力
@@ -8579,7 +8579,7 @@ layout : two-cols
 
 ---
 layout: cover
-background: /image/fanchuan.jpg
+background: ./image/fanchuan.jpg
 class: text-center
 hideInToc: true
 ---
@@ -8696,7 +8696,7 @@ hideInToc: true
 ---
 layout: cover
 class: text-left
-background: image/weilian.jpg
+background: ./image/weilian.jpg
 ---
 
 <div class="flex flex-col justify-start items-start h-full pt-16 pl-10">
@@ -10155,7 +10155,7 @@ int main(){
 ---
 layout: cover
 class: text-left
-background: /image/while1.jpeg
+background: ./image/while1.jpeg
 ---
 
 ## 第7节 while 循环
@@ -11371,7 +11371,7 @@ End
 ---
 layout: cover
 class: text-left
-background: /image/3-8/1.jpg
+background: ./image/3-8/1.jpg
 ---
 
 ## 第8节 循环嵌套
