@@ -1284,6 +1284,8 @@ layout: two-cols-header
 
 第二行交换后两个瓶子的墨水数量（单位ml）。
 
+<div class="grid grid-cols-2 gap-3 items-start">
+
 ```[输入样例] {lines:false}
 无
 ```
@@ -1292,6 +1294,8 @@ layout: two-cols-header
 a=10 b=20
 a=20 b=10
 ```
+
+</div>
 
 ::right::
 
