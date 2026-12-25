@@ -2,7 +2,7 @@
 <template>
   <!-- 仅在满足显示条件时渲染右上角 Logo -->
   <div v-if="shouldShowLogo" class="slidev-corner-logo">
-    <img src="/image/logo3.png" alt="Logo" />
+    <img src="/image/logo11.png" alt="Logo" />
   </div>
 </template>
 
@@ -27,14 +27,14 @@ const shouldShowLogo = computed(() => {
 <style scoped>
 .slidev-corner-logo {
   position: fixed;
-  top: 18px;
-  right: 22px;
+  top: 86%;
+  right: 12px;
   z-index: 40;
   pointer-events: none; /* 避免遮挡右上角工具栏或页面点击 */
 }
 
 .slidev-corner-logo img {
-  height: 36px;
+  height: 48px;
   width: auto;
   display: block;
 }

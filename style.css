@@ -26,5 +26,8 @@ footer.fixed {
   display: none !important;
 }
 
-
-
+/* 调整代码字体大小和行高 */
+:root{
+  --slidev-code-font-size: 16px !important; /* 根据需要调整代码字体大小 */
+  --slidev-code-font-line-height: 1.5 !important; /* 根据需要调整代码行高 */
+}

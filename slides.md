@@ -1,13 +1,13 @@
 ---
 # try also 'default' to start simple
 
-#theme: academic #非常好
-#theme: dracula  常用
+theme: academic #非常好
+#theme: dracula  #常用
 #theme: vuetiful  # 很好
 #theme: frankfurt #不错
 
 # 官方主题
-theme: default
+#theme: default
 #theme: seriph
 #theme: apple-basic
 #theme: bricks
@@ -33,8 +33,6 @@ theme: default
 #theme: light Icons 不可用
 #theme: eloc 字体太大
 #theme: penguin 不可用
-
-
 
 # colorSchema: light
 
@@ -458,18 +456,17 @@ layout: two-cols-header
 using namespace std;
 int main(){
 	
-  cout << "春晓" << endl;
-  cout << "春眠不觉晓，" << endl;
-  cout << "处处蚊子咬。" << endl;
-  cout << "夜来嗡嗡声，" << endl;
-  cout << "脓包知多少。" << endl;
+    cout << "春晓" << endl;
+    cout << "春眠不觉晓，" << endl;
+    cout << "处处蚊子咬。" << endl;
+    cout << "夜来嗡嗡声，" << endl;
+    cout << "脓包知多少。" << endl;
 
 	return 0;
 }
 ```
 
 </div>
-
 
 ---
 
@@ -713,13 +710,13 @@ int main(){
 
 
 ---
-layout: two-cols-header
+layout: two-cols
 
 ---
 
 ### 平均分
 
-::left::
+
 
 【题目描述】
 
@@ -8847,7 +8844,7 @@ int main(){
 
     // 【枚举核心】从 1 开始依次尝试每一种可能的总人数
     //  在 1 到 100000 之间必定能找到解
-    // 求最大，从最大的开始，第一个找打的就是最大的。
+    // 求最大，从最大的开始，第一个找到的就是最大的。
     for (int i = 100000; i > 0; i--) { 
         if (i % 3 == a && i % 5 == b && i % 7 == c) {
             cout << i << "\n";
@@ -8860,7 +8857,6 @@ int main(){
 ```
 ````
 </v-click>
-
 
 ---
 layout: two-cols-header
@@ -10107,6 +10103,14 @@ int main(){
 -->
 
 ---
+layout: cover
+background: https://picsum.photos/1200/675?_=${Math.random()}
+class: text-center
+hideInToc: true
+---
+
+## 谢谢观看
+---
 
 ### B2081 与 7 无关的数
 
@@ -11058,10 +11062,9 @@ cin >> n 会返回 cin 流的引用，在 while 条件中会隐式转换为 bool
 
 
 ---
-layout: two-cols-header
+layout: two-cols
 ---
 
-::left::
 
 ### 3204：【例34.1】 计分程序 
 
@@ -11371,6 +11374,15 @@ End
 **小历史**
 
 角谷猜想（又称考拉兹猜想、3n+1猜想或冰雹猜想）由德国数学家洛萨·考拉兹（Lothar Collatz）于 1937 年提出，后因日本数学家角谷静夫在 20 世纪 60 年代前后于美国高校传播而得名。它规则极简，却至今仍是数论中的未解难题。
+
+---
+layout: cover
+background: https://picsum.photos/1200/675?_=${Math.random()}
+class: text-center
+hideInToc: true
+---
+
+## 谢谢观看
 
 ---
 layout: cover
@@ -11688,6 +11700,73 @@ for (int i = 0; i < n; j++){
 <v-click>
 
 > 写外层循环时，注意内层循环缩进；每一行结束后，要换行；外层循环的变量不能与内层循环变量一样 
+
+</v-click>
+
+---
+layout: two-cols
+---
+
+### 3230：练38.1 宇宙大爆炸
+
+现在宇宙从第 0秒开始膨胀，每秒会膨胀一圈。第 1 秒时，宇宙的形状为
+
+``` {lines:false}
+*
+```
+
+第 2 秒时，宇宙的形状为
+
+``` {lines:false}
+***
+***
+***
+````
+………………
+
+现在请你输出宇宙大爆炸后第 n 秒的形状。
+
+【输入】
+
+一个整数 n(1≤n≤100)。
+
+【输出】
+
+输出宇宙在第 n 秒的形状。
+
+::right::
+
+<div class="grid grid-cols-2 gap-3 items-start">
+
+```[输入样例] {lines:false}
+3
+```
+
+```[输出样例] {lines:false}
+*****
+*****
+*****
+*****
+*****
+```
+</div>
+
+> 找秒数与行、列之间的关系。在第1秒，行1，列1； 第2秒，行3，列3；第3秒，行5列5。想一想他们之间有什么规律?
+
+
+<v-click>
+
+``` cpp [题解]
+int n;
+cin >> n;
+
+for (int i = 0; i < 2*n-1; i++){
+    for (int j = 0; j < 2*n-1; j++){
+        cout << '*';
+    }
+    cout << endl;
+}
+```
 
 </v-click>
 
@@ -12032,6 +12111,104 @@ for (int i = 0; i < n; i++){
 
 </v-click>
 
+---
+layout: two-cols
+---
+
+
+### 3215：【例36.1】 计算矩阵边缘元素之和
+
+【题目描述】
+输入一个整数矩阵，计算位于矩阵边缘的元素之和。所谓矩阵边缘的元素，就是第一行和最后一行的元素以及第一列和最后一列的元素。
+
+【输入】
+
+第一行分别为矩阵的行数 m 和列数 n（m<100，n<100），两者之间以一个空格分开;接下来输入的m行数据中，每行包含n个整数（取值范围为 [0, 9]），整数之间以一个空格分开。
+
+【输出】
+
+输出对应矩阵的边缘元素和。
+
+```[输入样例] {lines:false}
+3 3
+3 4 1
+3 7 1
+2 0 1
+```
+```[输出样例] {lines:false}
+15
+```
+
+::right::
+
+<v-click>
+
+```cpp [题解]
+int m, n, sum = 0;
+cin >> m >> n;
+for (int i = 0; i < m; i++){
+    for (int j = 0; j < n; j++){
+        int a;
+        cin >> a;
+        if (i==0 || i == m-1 || j == 0 || j == n-1){
+            sum = sum + a;
+        }
+    }
+}
+
+cout << sum;
+```
+
+</v-click>
+
+---
+layout: two-cols
+---
+
+### 3218：练36.1 矩阵对角线元素之和
+
+给定一个 3×3 的矩阵，请你求出对角线元素之和。
+
+【输入】
+
+按照行优先顺序输入一个 3×3 矩阵，每个矩阵元素均为整数且取值范围为 [1,9]。
+
+【输出】
+
+输出从左下角到右上角这条对角线上的元素之和。
+
+```[输入样例] {lines:false}
+1 2 3
+3 4 5
+6 0 1
+```
+
+```[输出样例] {lines:false}
+13
+```
+
+::right::
+
+<v-click>
+
+``` cpp [题解]
+int sum = 0;
+for (int i = 0; i < 3; i++){
+    for (int j = 0; j < 3; j++){
+        int a;
+        cin >> a;
+        if(i+j == 2){
+            sum = sum + a;
+        }
+    }
+}
+
+cout << sum;
+```
+
+</v-click>
+
+
 
 ---
 layout: two-cols
@@ -12094,6 +12271,7 @@ layout: two-cols
 ```
 
 </div>
+
 
 ::right::
 
@@ -12261,13 +12439,162 @@ for (int i = 1; i <= 9; i++){
 
 
 ---
+layout: two-cols
+---
 
 ### 鸡兔同笼
 
 
+农场里关着鸡和兔子，已知它们的总头数是 $35$，总腿数是 $94$（每只鸡有 $2$ 条腿，每只兔子有 $4$ 条腿）。请你编写一个 C++ 程序，求出鸡和兔子各有多少只。
+
+【输入格式】
+
+无输入。
+
+【输出格式】
+
+输出一行，包含两个整数，分别表示鸡的数量和兔子的数量，中间用空格隔开。
+
+<div class="grid grid-cols-2 gap-3 items-start">
+
+```[样例输入] {lines:false}
+无
+```
+
+```[样例输出] {lines:false}
+23 12
+```
+</div>
+
+<br>
+
+> 这道题需要使用枚举法，不同于之前所学的枚举法，之前所学的枚举法都是一个变量。判断质数、韩信点兵、爸爸的年龄都是单个变量枚举。而在这里我们需要枚举2个变量所组成的所有组合，才能解出这道题。
+
+::right::
+
+```
+2*0 + 4*0 = 94
+2*0 + 4*1 = 94
+2*0 + 4*2 = 94
+...
+2*0 + 4*35 = 94
+```
+
+<v-click>
+
+```cpp
+for (int x = 0; x <= 35; x++){
+    for (int y = 0; y <= 35; y++){
+        if (2*x + 4*y == 94 && x + y == 35){
+            cout << x << " " << y << endl;
+        }
+    }
+}
+```
+</v-click>
+
+<v-click>
+
+```
+2*0 + 4*35 = 94
+2*1 + 4*34 = 94
+2*2 + 4*33 = 94
+...
+2*35 + 4*0 = 94
+```
+
+```cpp
+for (int x = 0; x <= 35; x++){
+    if (2*x + 4*(35-x) == 94) {
+        cout << x << " " << 35 - x << endl;
+    }
+}
+```
+
+</v-click>
+
+---
+layout: two-cols
 ---
 
-### 百钱买百鸡
+### 3239：练39.4 百钱买百鸡
+
+百钱买百鸡问题：3文钱可以买1只公鸡，2文钱可以买1只母鸡，1文钱可以买3
+只小鸡，要用100文钱买100只鸡，求公鸡，母鸡，小鸡各多少只？
+
+【输入】
+
+无。
+
+【输出】
+
+第一行分别输出公鸡，母鸡，小鸡，按每个词语占5个字符的宽度。接着输出各种公鸡、母鸡、小鸡的数量，依次由小到大，每种情况各占一行,并每个整数占5个字符的宽度。
+
+```[输入样例] {lines:false}
+无
+```
+
+```[输出样例] {lines:false}
+公鸡  母鸡 小鸡
+5   32   63
+10   24   66
+15   16   69
+20    8   72
+```
+
+::right::
+
+> 三个种类，需要三层循环进行枚举
+
+``` {lines:false}
+3*1 + 2*1 + 1/3 = 100
+3*1 + 2*1 + 2/3 = 100
+3*1 + 2*1 + 3/3 = 100
+...
+3*1 + 2*1 + 98/3 = 100
+3*1 + 2*1 + 99/3 = 100
+3*1 + 2*1 + 100/3 = 100
+...
+3*1 + 2*2 + 1/3 = 100
+3*1 + 2*2 + 2/3 = 100
+3*1 + 2*2 + 3/3 = 100
+...
+```
+
+<v-click>
+
+````md magic-move
+
+```cpp
+printf("公鸡   母鸡   小鸡\n");
+for (int i = 1; i <= 100; i++){
+    for (int j = 1; j <= 100; j++){
+        for (int k = 1; k <= 100; k++){
+            if(3*i+2*j+k/3==100 && i+j+k == 100 && k%3==0){ 
+                printf("%5d%5d%5d\n", i, j, k);
+            }
+        }
+    }
+}
+```
+
+```cpp
+printf("公鸡   母鸡   小鸡\n");
+for(int i=1;i<=100;i++){
+    for(int j=1;j<=100-i;j++){
+        int k=100-i-j;
+        if(3*i+2*j+k/3==100 && k%3==0) {
+            printf("%5d%5d%5d\n", i, j, k);
+        }
+    }
+}
+```
+
+````
+
+</v-click>
+
+> 减少枚举范围可以有效的降低运行时间
 
 
 ---
@@ -12441,8 +12768,7 @@ cout << "Total teams:" << total;
 
 ---
 
-
-### 挑战
+## 挑战
 
 ---
 layout: two-cols-header
@@ -12475,6 +12801,163 @@ layout: two-cols-header
 *****
 *****
 ```
+
+---
+
+### 计算矩阵内部元素之和
+
+输入一个整数矩阵，计算位于矩阵内部的元素之和。所谓矩阵内部的元素，就是除了第一行、最后一行、第一列和最后一列之外的所有元素。如果矩阵没有内部元素（例如只有 1 行或 2 行），则输出 0。
+
+【输入】
+
+第一行分别为矩阵的行数 \(m\) 和列数 \(n\)（\(1 \le m, n < 100\)），两者之间以一个空格分开；
+
+接下来输入的 \(m\) 行数据中，每行包含 \(n\) 个整数（取值范围为 \([0, 9]\)），整数之间以一个空格分开。
+
+【输出】
+输出对应矩阵的内部元素和。
+
+```[输入样例] {lines:false}
+4 4
+1 2 3 4
+5 6 7 8
+9 1 2 3
+4 5 6 7
+```
+
+```[输出样例] {lines: false}
+16
+```
+
+---
+
+### 计算方阵主、副对角线元素之和
+
+输入一个 \(n \times n\) 的整数方阵，计算位于方阵主对角线（从左上角到右下角）和副对角线（从右上角到左下角）上的所有元素之和。注意：如果 \(n\) 为奇数，两条对角线交叉处的中心元素只能计算一次。
+
+【输入】
+
+第一行为方阵的行数（列数）\(n\)（\(1 \le n < 100\)）；
+
+接下来输入的 \(n\) 行数据中，每行包含 \(n\) 个整数（取值范围为 \([0, 9]\)），整数之间以一个空格分开。
+
+【输出】
+
+输出对应方阵的两条对角线元素之和。
+
+```[输入样例] {lines:false}
+3
+1 2 3
+4 5 6
+7 8 9
+```
+```[输出样例] {lines:false}
+25
+```
+
+---
+layout: two-cols
+---
+
+### 剪刀石头布
+
+在 C++ 课堂中，老师用数字编码表示“剪刀石头布”的出拳选项：
+
+0 表示剪刀
+
+1 表示石头
+
+2 表示布
+
+在正式判定胜负之前，需要先生成一份完整对阵表，列出两位玩家所有可能的出拳组合（共 $3 \times 3 = 9$ 种）。
+
+【题目描述】
+
+无需输入。请使用双层嵌套循环，按外层玩家 i（0 到 2）、内层玩家 j（0 到 2）的顺序，输出全部对阵组合，不需要判断输赢。
+
+每行输出格式为：i vs j。
+
+【输出格式】
+
+共 $9$ 行，每行一个 i vs j。
+
+::right::
+
+```[样例输入]{lines:false}
+无
+```
+
+```[样例输出] {lines:false}
+0 vs 0
+0 vs 1
+0 vs 2
+1 vs 0
+1 vs 1
+1 vs 2
+2 vs 0
+2 vs 1
+2 vs 2
+````
+
+<!--
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    for (int i = 0; i <= 2; i++) {
+        for (int j = 0; j <= 2; j++) {
+            cout << i << " vs " << j << "\n";
+        }
+    }
+    return 0;
+}
+
+-->
+
+---
+layout: two-cols
+---
+
+### 剪刀石头布2
+
+在 C++ 嵌套循环课堂中，老师用数字编码表示“剪刀石头布”的出拳选项：
+
+0 表示剪刀
+1 表示石头
+2 表示布
+
+现在将参与人数从两人扩展为三人。在讨论胜负或特殊规则之前，需要先列出三人同时出拳的所有可能组合（共 $3 \times 3 \times 3 = 27$ 种）。
+
+题目描述
+
+无需输入。请使用三层嵌套循环，按第一位玩家 i（0 到 2）、第二位玩家 j（0 到 2）、第三位玩家 k（0 到 2）的顺序，输出全部出拳组合，不需要判断输赢。
+
+每行输出格式为：i vs j vs k。
+
+输出格式
+
+共 $27$ 行，每行一个 i vs j vs k。
+
+::right::
+
+```[输入样例] {lines:false}
+无
+```
+
+```[输出样例 前10行示意] {lines:false}
+0 vs 0 vs 0
+0 vs 0 vs 1
+0 vs 0 vs 2
+0 vs 1 vs 0
+0 vs 1 vs 1
+0 vs 1 vs 2
+0 vs 2 vs 0
+0 vs 2 vs 1
+0 vs 2 vs 2
+1 vs 0 vs 0
+```
+
 
 ---
 layout: two-cols
@@ -12552,15 +13035,57 @@ int main() {
 
 ---
 
-### 剪刀石头布
+### 3219：练36.2 不定方程求解
 
+给定正整数a，b，c。求不定方程 ax+by=c关于未知数x和y的所有非负整数解组数。
 
+【输入】
+
+一行，包含三个正整数a，b，c，两个整数之间用单个空格隔开。每个数均不大于1000。
+
+【输出】
+
+一个整数，即不定方程的非负整数解组数。
+
+<div class="grid grid-cols-2 gap-3 items-start">
+
+```[输入样例] {lines:false}
+2 3 18
+```
+
+```[输出样例] {lines:false}
+4
+```
+
+</div>
+
+<!--
+#include <bits/stdc++.h>
+using namespace std;
+
+int main(){
+	int a, b, c, cnt = 0;
+    cin >> a >> b >> c;
+
+    for (int x = 0; x <= 1000; x++){
+        for (int y = 0; y <= 1000; y++){
+            if (a*x + b*y == c) cnt++;
+        }
+    }
+
+    cout << cnt;
+	
+	return 0;
+}
+-->
+---
+layout: cover
+background: https://picsum.photos/1200/675?_=${Math.random()}
+class: text-center
+hideInToc: true
 ---
 
-### 剪刀石头布2
-
-
-
+## 谢谢观看
 
 ---
 layout: cover
@@ -14465,6 +14990,79 @@ int main() {
 	return 0;
 }
 ```
+---
+layout: cover
+
+#background: https://cover.sli.dev
+
+background: https://picsum.photos/1920/1080
+
+---
+
+# C++ 进阶篇
+
+---
+layout: cover
+background: https://picsum.photos/1920/1080
+class: text-center
+---
+
+# 第五章 数组
+---
+layout: cover
+class: text-center
+background: https://cover.sli.dev
+---
+
+# 第1节 数组的概念以及定义
+---
+layout: two-cols
+---
+
+
+### 数组
+
+<br>
+
+<img src="/image/05/01.jpeg"  class="w-2/3"/>
+
+<br>
+
+<img src="/image/05/02.jpeg" class="w-2/3"/>
+
+::right::
+
+
+- 数组用于在单个变量中存储多个值，而不是为每个值单独声明变量。
+
+<br>
+
+> 用之前所学的方式，表示一个班级的成绩。我们需要对每一个人都分配一个变量，变量可能是这样的 score01, score02,score03...。
+>
+> 用数组，则只需要一个变量就可以，每个人分配一个编号即可。
+
+<br>
+
+- 数组的声明很简单，先定义变量的类型，然后是变量名称，再加上方括号, 最后再方括号里加上数组存储元素的数量。
+
+
+```cpp
+// 每个值都分配一个变量
+int score01, score02, score03, score04;
+
+// 数组
+int score[4];
+```
+
+---
+
+
+
+
+
+
+
+
 
 ---
 layout: cover
@@ -15160,7 +15758,6 @@ int main() {
             if (dist < min_dist || i == 0) {
                 min_dist = dist;
             }
-            cout << min_dist << endl;
         }
     }
     // 保留10位小数
@@ -15543,5 +16140,3 @@ layout: center
 ---
 
 <div class="slidev-vclick-target slidev-vclick-hidden">Text</div>
-
----
