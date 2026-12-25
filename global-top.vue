@@ -2,7 +2,7 @@
 <template>
   <!-- 仅在满足显示条件时渲染右上角 Logo -->
   <div v-if="shouldShowLogo" class="slidev-corner-logo">
-    <img src="/image/logo11.png" alt="Logo" />
+    <img src="/image/logo8.png" alt="Logo" />
   </div>
 </template>
 
